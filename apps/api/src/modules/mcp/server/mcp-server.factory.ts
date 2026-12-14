@@ -93,7 +93,7 @@ export class McpServerFactory {
     const server = new McpServer(
       {
         name: 'openathlete',
-        title: 'OpenAthlete',
+        title: 'MetaRunners',
         version: '1.0.0',
         websiteUrl: 'https://openathlete.org',
       },

@@ -36,14 +36,14 @@ export const LIST_OF_KIND: Record<LifecycleEmailKind, EmailList | null> = {
 /** Why the person gets the emails of a list, at their foot */
 export const LIST_REASONS: Record<EmailList, Record<EmailLanguage, string>> = {
   tips: {
-    FR: 'Vous recevez ces conseils parce que vous avez un compte OpenAthlete.',
-    EN: 'You get these tips because you have an OpenAthlete account.',
-    IT: 'Ricevi questi consigli perché hai un account OpenAthlete.',
-    ES: 'Recibes estos consejos porque tienes una cuenta de OpenAthlete.',
-    PT_BR: 'Você recebe estas dicas porque tem uma conta no OpenAthlete.',
-    DE: 'Du erhältst diese Tipps, weil du ein OpenAthlete-Konto hast.',
-    PL: 'Dostajesz te wskazówki, bo masz konto w OpenAthlete.',
-    NL: 'Je ontvangt deze tips omdat je een OpenAthlete-account hebt.',
+    FR: 'Vous recevez ces conseils parce que vous avez un compte MetaRunners.',
+    EN: 'You get these tips because you have a MetaRunners account.',
+    IT: 'Ricevi questi consigli perché hai un account MetaRunners.',
+    ES: 'Recibes estos consejos porque tienes una cuenta de MetaRunners.',
+    PT_BR: 'Você recebe estas dicas porque tem uma conta no MetaRunners.',
+    DE: 'Du erhältst diese Tipps, weil du ein MetaRunners-Konto hast.',
+    PL: 'Dostajesz te wskazówki, bo masz konto w MetaRunners.',
+    NL: 'Je ontvangt deze tips omdat je een MetaRunners-account hebt.',
   },
   recap: {
     FR: 'Vous recevez ce récapitulatif chaque mois où vous vous entraînez.',
@@ -87,15 +87,15 @@ export const LIST_REASONS: Record<EmailList, Record<EmailLanguage, string>> = {
     NL: 'Je ontvangt dit overzicht op maandag, zolang je traint of plant.',
   },
   coach_weekly: {
-    FR: 'Tu reçois ce point le lundi parce que tu coaches des athlètes sur OpenAthlete.',
-    EN: 'You get this on Mondays because you coach athletes on OpenAthlete.',
-    IT: 'Ricevi questo punto il lunedì perché alleni atleti su OpenAthlete.',
-    ES: 'Recibes este resumen los lunes porque entrenas a atletas en OpenAthlete.',
+    FR: 'Tu reçois ce point le lundi parce que tu coaches des athlètes sur MetaRunners.',
+    EN: 'You get this on Mondays because you coach athletes on MetaRunners.',
+    IT: 'Ricevi questo punto il lunedì perché alleni atleti su MetaRunners.',
+    ES: 'Recibes este resumen los lunes porque entrenas a atletas en MetaRunners.',
     PT_BR:
-      'Você recebe este resumo às segundas porque treina atletas no OpenAthlete.',
-    DE: 'Du erhältst diese Übersicht montags, weil du Athleten auf OpenAthlete betreust.',
-    PL: 'Dostajesz to podsumowanie w poniedziałki, bo trenujesz zawodników w OpenAthlete.',
-    NL: 'Je ontvangt dit overzicht op maandag omdat je atleten coacht op OpenAthlete.',
+      'Você recebe este resumo às segundas porque treina atletas no MetaRunners.',
+    DE: 'Du erhältst diese Übersicht montags, weil du Athleten auf MetaRunners betreust.',
+    PL: 'Dostajesz to podsumowanie w poniedziałki, bo trenujesz zawodników w MetaRunners.',
+    NL: 'Je ontvangt dit overzicht op maandag omdat je atleten coacht op MetaRunners.',
   },
 };
 

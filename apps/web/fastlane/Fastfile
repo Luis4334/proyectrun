@@ -16,7 +16,7 @@ skip_docs
 opt_out_usage
 
 WEB_DIR = File.expand_path("..", __dir__)
-APP_ID = "org.openathlete"
+APP_ID = "org.metarunners"
 APPLE_TEAM_ID = "UYGGB9NHYF"
 XCODE_PROJECT = File.join(WEB_DIR, "ios/App/App.xcodeproj")
 XCODE_WORKSPACE = File.join(WEB_DIR, "ios/App/App.xcworkspace")

@@ -39,7 +39,7 @@ export function garminExercise(exerciseRef: string | null | undefined): {
 }
 
 // Shown to the user in Garmin Connect; 20 characters at most
-const WORKOUT_PROVIDER = 'OpenAthlete';
+const WORKOUT_PROVIDER = 'MetaRunners';
 const WORKOUT_SOURCE_ID = 'OpenAthlete';
 
 /** Garmin sports whose steps take an exercise */

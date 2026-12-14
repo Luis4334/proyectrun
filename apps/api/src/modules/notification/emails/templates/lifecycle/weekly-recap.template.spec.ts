@@ -139,7 +139,7 @@ describe('buildWeeklyRecapEmail', () => {
       }),
     );
     expect(text).toContain(
-      "Les Supporters couvrent 41\u00a0% des frais d'OpenAthlete.",
+      "Les Supporters couvrent 41\u00a0% des frais d'MetaRunners.",
     );
     expect(text).not.toContain('objectif');
     expect(html).toContain('width="41%"');

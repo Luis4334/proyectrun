@@ -7,8 +7,8 @@ import {
   useRecordSignupAttributionMutation,
 } from '@/api/user';
 import { userKeys } from '@/api/user/user.keys';
-import logoDarkSrc from '@/assets/logos/logo_dark.svg';
-import logoWhiteSrc from '@/assets/logos/logo_white.svg';
+import logoWhiteSrc from '@/assets/logos/metarunners-white.png';
+import logoDarkSrc from '@/assets/logos/metarunners.png';
 import { CoachJoinLinkCard } from '@/components/coach-join-link';
 import { LanguageSwitcher } from '@/components/language-switcher';
 import { Button } from '@/components/ui/button';
@@ -645,7 +645,7 @@ export function OnboardingView() {
           {current === 'role' ? (
             <img
               src={resolvedTheme === 'dark' ? logoWhiteSrc : logoDarkSrc}
-              alt="OpenAthlete"
+              alt="MetaRunners"
               className="h-6 lg:hidden"
             />
           ) : (

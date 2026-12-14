@@ -131,7 +131,7 @@ export class OAuthService {
       authorization_servers: [this.urls.issuer],
       scopes_supported: scopesFor(OAUTH_SCOPES, 'MCP'),
       bearer_methods_supported: ['header'],
-      resource_name: 'OpenAthlete',
+      resource_name: 'MetaRunners',
       resource_documentation:
         'https://docs.openathlete.org/docs/guides/ai-agents',
     };
@@ -144,7 +144,7 @@ export class OAuthService {
       authorization_servers: [this.urls.issuer],
       scopes_supported: scopesFor(OAUTH_SCOPES, 'ACTIVITY_IMPORT'),
       bearer_methods_supported: ['header'],
-      resource_name: 'OpenAthlete activity import',
+      resource_name: 'MetaRunners activity import',
       resource_documentation:
         'https://docs.openathlete.org/docs/guides/activity-import-api',
     };

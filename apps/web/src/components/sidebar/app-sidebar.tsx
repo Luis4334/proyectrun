@@ -2,8 +2,8 @@ import {
   useGetMyCoachedAthletesQuery,
   useGetMyCoachesQuery,
 } from '@/api/athlete';
-import logoDarkSrc from '@/assets/logos/logo_dark.svg';
-import logoWhiteSrc from '@/assets/logos/logo_white.svg';
+import logoWhiteSrc from '@/assets/logos/metarunners-white.png';
+import logoDarkSrc from '@/assets/logos/metarunners.png';
 import { CoachAthleteNav } from '@/components/coach-nav/coach-athlete-nav';
 import { FinderButton } from '@/components/finder/finder-button';
 import { CollapsedAthleteMenu } from '@/components/sidebar/collapsed-athlete-menu';
@@ -210,7 +210,7 @@ export function AppSidebar({ ...props }: ComponentProps<typeof Sidebar>) {
             <img
               src={resolvedTheme === 'dark' ? logoWhiteSrc : logoDarkSrc}
               alt={m.ui_logo_alt()}
-              className="h-10 w-10"
+              className="h-9 w-auto max-w-28 object-contain"
             />
           </Link>
           {isMobile && (

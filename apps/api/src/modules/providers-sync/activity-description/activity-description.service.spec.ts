@@ -103,7 +103,7 @@ describe('ActivityDescriptionService.write', () => {
     expect(text).toContain('🌡️ 14 °C');
     expect(text).toContain('⛰️ hills 40 s');
     expect(text).toContain('📈 Training load: 64 TRIMP');
-    expect(text).toContain('⚡ Analysis by OpenAthlete · openathlete.org');
+    expect(text).toContain('⚡ Analysis by MetaRunners · openathlete.org');
   });
 
   it('writes in the language chosen for the descriptions', async () => {
@@ -112,7 +112,7 @@ describe('ActivityDescriptionService.write', () => {
     });
     await service.write(job);
     expect(strava.updateActivityDescription.mock.calls[0][2]).toContain(
-      'Analisi di OpenAthlete',
+      'Analisi di MetaRunners',
     );
   });
 
@@ -150,7 +150,7 @@ describe('ActivityDescriptionService.write', () => {
   it('never writes twice', async () => {
     const { service, strava } = setup({
       current:
-        'Legs felt good\n\n✅ Nicely done\n\n⚡ Analysis by OpenAthlete · openathlete.org',
+        'Legs felt good\n\n✅ Nicely done\n\n⚡ Analysis by MetaRunners · openathlete.org',
     });
     await expect(service.write(job)).resolves.toBe('already-written');
     expect(strava.updateActivityDescription).not.toHaveBeenCalled();

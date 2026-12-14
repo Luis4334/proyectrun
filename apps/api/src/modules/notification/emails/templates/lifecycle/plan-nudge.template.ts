@@ -9,7 +9,7 @@ const translations = {
     subject: 'Ajoutez votre prochaine course',
     preview: 'Ou partez d’un plan gratuit, à vos allures.',
     body: "Vos séances arrivent bien depuis une semaine. Pour l'instant, rien n'est prévu dans votre calendrier.",
-    race: "Si vous avez une course en vue, ajoutez-la : OpenAthlete compte les semaines qui restent, et vous pouvez construire votre plan jusqu'au jour J.",
+    race: "Si vous avez une course en vue, ajoutez-la : MetaRunners compte les semaines qui restent, et vous pouvez construire votre plan jusqu'au jour J.",
     button: 'Ajouter ma course',
     plans: [
       "Pas encore d'objectif ? ",
@@ -21,7 +21,7 @@ const translations = {
     subject: 'Add your next race',
     preview: 'Or start from a free plan, at your own paces.',
     body: 'Your sessions have been coming in for a week. So far, nothing is planned in your calendar.',
-    race: 'If you have a race in mind, add it: OpenAthlete counts the weeks left, and you can build your plan up to race day.',
+    race: 'If you have a race in mind, add it: MetaRunners counts the weeks left, and you can build your plan up to race day.',
     button: 'Add my race',
     plans: [
       'No goal yet? ',
@@ -33,7 +33,7 @@ const translations = {
     subject: 'Aggiungi la tua prossima gara',
     preview: 'Oppure parti da un piano gratuito, con i tuoi ritmi.',
     body: 'Le tue sessioni arrivano da una settimana. Per ora nel calendario non c’è niente in programma.',
-    race: 'Se hai una gara in vista, aggiungila: OpenAthlete conta le settimane che mancano e puoi costruire il tuo piano fino al giorno della gara.',
+    race: 'Se hai una gara in vista, aggiungila: MetaRunners conta le settimane che mancano e puoi costruire il tuo piano fino al giorno della gara.',
     button: 'Aggiungi la mia gara',
     plans: [
       'Ancora nessun obiettivo? ',
@@ -45,7 +45,7 @@ const translations = {
     subject: 'Añade tu próxima carrera',
     preview: 'O empieza con un plan gratuito, a tus ritmos.',
     body: 'Tus sesiones llegan desde hace una semana. Por ahora no hay nada previsto en tu calendario.',
-    race: 'Si tienes una carrera en mente, añádela: OpenAthlete cuenta las semanas que faltan y puedes preparar tu plan hasta el día de la carrera.',
+    race: 'Si tienes una carrera en mente, añádela: MetaRunners cuenta las semanas que faltan y puedes preparar tu plan hasta el día de la carrera.',
     button: 'Añadir mi carrera',
     plans: [
       '¿Aún sin objetivo? ',
@@ -57,7 +57,7 @@ const translations = {
     subject: 'Adicione sua próxima prova',
     preview: 'Ou comece com um plano gratuito, nos seus ritmos.',
     body: 'Seus treinos estão chegando há uma semana. Por enquanto, não há nada planejado no seu calendário.',
-    race: 'Se você tem uma prova em vista, adicione-a: o OpenAthlete conta as semanas que faltam e você pode montar seu plano até o dia da prova.',
+    race: 'Se você tem uma prova em vista, adicione-a: o MetaRunners conta as semanas que faltam e você pode montar seu plano até o dia da prova.',
     button: 'Adicionar minha prova',
     plans: [
       'Ainda sem objetivo? ',
@@ -69,7 +69,7 @@ const translations = {
     subject: 'Trag deinen nächsten Wettkampf ein',
     preview: 'Oder starte mit einem kostenlosen Plan, in deinem Tempo.',
     body: 'Deine Aktivitäten kommen seit einer Woche an. Bisher ist in deinem Kalender aber nichts geplant.',
-    race: 'Wenn du einen Wettkampf im Blick hast, trag ihn ein: OpenAthlete zählt die verbleibenden Wochen, und du kannst deinen Plan bis zum Wettkampftag aufbauen.',
+    race: 'Wenn du einen Wettkampf im Blick hast, trag ihn ein: MetaRunners zählt die verbleibenden Wochen, und du kannst deinen Plan bis zum Wettkampftag aufbauen.',
     button: 'Wettkampf hinzufügen',
     plans: [
       'Noch kein Ziel? ',
@@ -80,8 +80,8 @@ const translations = {
   PL: {
     subject: 'Dodaj swój najbliższy start',
     preview: 'Albo zacznij od darmowego planu, dopasowanego do Twojego tempa.',
-    body: 'Od tygodnia Twoje treningi trafiają do OpenAthlete bez problemu. Na razie jednak w Twoim kalendarzu nic nie jest zaplanowane.',
-    race: 'Jeśli masz na oku jakiś start, dodaj go: OpenAthlete policzy pozostałe tygodnie, a Ty zbudujesz plan aż do dnia zawodów.',
+    body: 'Od tygodnia Twoje treningi trafiają do MetaRunners bez problemu. Na razie jednak w Twoim kalendarzu nic nie jest zaplanowane.',
+    race: 'Jeśli masz na oku jakiś start, dodaj go: MetaRunners policzy pozostałe tygodnie, a Ty zbudujesz plan aż do dnia zawodów.',
     button: 'Dodaj start',
     plans: [
       'Nie masz jeszcze celu? ',
@@ -93,7 +93,7 @@ const translations = {
     subject: 'Zet je volgende wedstrijd in de agenda',
     preview: 'Of begin met een gratis schema, op jouw tempo.',
     body: 'Je trainingen komen al een week goed binnen. Maar in je agenda staat nog niets gepland.',
-    race: 'Heb je een wedstrijd op het oog? Voeg hem toe: OpenAthlete telt de resterende weken, en jij bouwt je plan op tot de wedstrijddag.',
+    race: 'Heb je een wedstrijd op het oog? Voeg hem toe: MetaRunners telt de resterende weken, en jij bouwt je plan op tot de wedstrijddag.',
     button: 'Wedstrijd toevoegen',
     plans: [
       'Nog geen doel? ',

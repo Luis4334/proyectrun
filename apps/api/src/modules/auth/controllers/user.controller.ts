@@ -664,7 +664,7 @@ export class UserController {
         acquisitionSource: {
           type: 'string',
           enum: [...ACQUISITION_SOURCES],
-          description: 'How the user heard of OpenAthlete',
+          description: 'How the user heard of MetaRunners',
           example: 'REDDIT',
         },
       },

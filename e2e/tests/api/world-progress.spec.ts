@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test';
 import { apiHeaders, createAthlete } from '../../support/api';
 import { API_URL } from '../../support/env';
 
-// OpenAthlete World's progress on the production images: the wallet's first
+// MetaRunners World's progress on the production images: the wallet's first
 // opening, a purchase, a segment time on its leaderboard, a route's badge
 
 const SPRINT = 'sprint:beach-road:f:0';

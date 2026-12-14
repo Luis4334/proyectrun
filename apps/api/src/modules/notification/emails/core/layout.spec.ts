@@ -4,13 +4,13 @@ import { renderEmail } from './layout';
 describe('renderEmail', () => {
   it.each([
     ['ES', 'es', 'acción en tu cuenta'],
-    ['EN', 'en', 'action on your OpenAthlete account'],
+    ['EN', 'en', 'action on your MetaRunners account'],
     ['FR', 'fr', 'action sur votre compte'],
     ['IT', 'it', 'azione sul tuo account'],
     ['PT_BR', 'pt-BR', 'ação na sua conta'],
-    ['DE', 'de', 'Aktion in deinem OpenAthlete-Konto'],
-    ['PL', 'pl', 'na Twoim koncie OpenAthlete'],
-    ['NL', 'nl', 'actie in je OpenAthlete-account'],
+    ['DE', 'de', 'Aktion in deinem MetaRunners-Konto'],
+    ['PL', 'pl', 'na Twoim koncie MetaRunners'],
+    ['NL', 'nl', 'actie in je MetaRunners-account'],
   ] as const)(
     'renders the %s language and footer',
     (language, htmlLanguage, footer) => {

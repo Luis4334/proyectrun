@@ -202,7 +202,7 @@ describe('weekly email (PostgreSQL)', () => {
     expect(sent).toHaveLength(1);
     const [email] = sent;
     expect(email.subject).toBe('Your week: 1 of 2 planned sessions');
-    expect(email.senderName).toBe('Tristan · OpenAthlete');
+    expect(email.senderName).toBe('Tristan · MetaRunners');
     expect(email.text).toContain('Sessions: 1 of 2');
     expect(email.text).toContain('Load: 100 TRIMP. 100% more');
     expect(email.text).toContain('Fitness (CTL)');
@@ -342,7 +342,7 @@ describe('weekly email (PostgreSQL)', () => {
     // One Supporter is too few for a count: 50 € a year is 3.47 € a month
     // before VAT, of 10 € of costs
     const text = sent.find((email) => withBar.includes(email.to))?.text;
-    expect(text).toContain("Supporters cover 34% of OpenAthlete's costs.");
+    expect(text).toContain("Supporters cover 34% of MetaRunners's costs.");
     expect(text).not.toContain('out of a goal of');
   });
 

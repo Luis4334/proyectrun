@@ -80,7 +80,7 @@ vi.mock('@/paraglide/messages', () => ({
       once: string;
     }) => `${year} for the year, or ${once} once.`,
     support_letter_cta: ({ nextYear }: { nextYear: number }) =>
-      `I support OpenAthlete for ${nextYear}`,
+      `I support MetaRunners for ${nextYear}`,
     support_letter_thanks: () => 'Thank you for being here,',
     support_letter_decline: () => 'Not this year',
   },
@@ -174,7 +174,7 @@ describe('SupportLetter', () => {
   it('leads to the offer, naming itself', () => {
     render();
     settle();
-    act(() => button('I support OpenAthlete for 2027').click());
+    act(() => button('I support MetaRunners for 2027').click());
 
     expect(mocks.capture).toHaveBeenCalledWith('supporter_nudge_clicked', {
       source: 'support_letter',

@@ -45,6 +45,6 @@ export function signedSenderName(
   signature: string,
   instanceName: string | undefined,
 ) {
-  const instance = instanceName || 'OpenAthlete';
+  const instance = instanceName || 'MetaRunners';
   return instance.includes(signature) ? instance : `${signature} · ${instance}`;
 }

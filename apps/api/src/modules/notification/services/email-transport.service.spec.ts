@@ -53,14 +53,14 @@ describe('EmailTransportService', () => {
     });
 
     await expect(
-      service.send({ ...email, senderName: 'OpenAthlete' }),
+      service.send({ ...email, senderName: 'MetaRunners' }),
     ).resolves.toBe(true);
 
     const [url, init] = fetchMock.mock.calls[0] as [string, RequestInit];
     expect(url).toBe('https://api.brevo.com/v3/smtp/email');
     expect(init.headers).toMatchObject({ 'api-key': 'key' });
     expect(JSON.parse(init.body as string)).toEqual({
-      sender: { email: 'team@example.com', name: 'OpenAthlete' },
+      sender: { email: 'team@example.com', name: 'MetaRunners' },
       to: [{ email: 'athlete@example.com' }],
       subject: 'Hi',
       htmlContent: '<p>Hi</p>',
@@ -72,7 +72,7 @@ describe('EmailTransportService', () => {
     const service = createService({
       BREVO_API_KEY: 'key',
       EMAIL_FROM: 'tristan@example.com',
-      EMAIL_FROM_NAME: 'Tristan · OpenAthlete',
+      EMAIL_FROM_NAME: 'Tristan · MetaRunners',
       EMAIL_REPLY_TO: 'hello@example.com',
     });
 
@@ -84,7 +84,7 @@ describe('EmailTransportService', () => {
 
     const [, init] = fetchMock.mock.calls[0] as [string, RequestInit];
     expect(JSON.parse(init.body as string)).toEqual({
-      sender: { email: 'tristan@example.com', name: 'Tristan · OpenAthlete' },
+      sender: { email: 'tristan@example.com', name: 'Tristan · MetaRunners' },
       to: [{ email: 'athlete@example.com' }],
       replyTo: { email: 'hello@example.com' },
       subject: 'Hi',
@@ -146,7 +146,7 @@ describe('EmailTransportService through Resend', () => {
     const service = createService({
       RESEND_API_KEY: 're_key',
       EMAIL_FROM: 'team@example.com',
-      EMAIL_FROM_NAME: 'OpenAthlete',
+      EMAIL_FROM_NAME: 'MetaRunners',
       EMAIL_REPLY_TO: 'hello@example.com',
     });
 
@@ -167,7 +167,7 @@ describe('EmailTransportService through Resend', () => {
       'idempotency-key': 'lifecycle-12',
     });
     expect(JSON.parse(init.body as string)).toEqual({
-      from: 'OpenAthlete <team@example.com>',
+      from: 'MetaRunners <team@example.com>',
       to: ['athlete@example.com'],
       reply_to: 'hello@example.com',
       subject: 'Hi',
@@ -295,13 +295,13 @@ describe('EmailTransportService over SMTP', () => {
     expect(service.isEnabled()).toBe(true);
 
     await expect(
-      service.send({ ...email, senderName: 'OpenAthlete' }),
+      service.send({ ...email, senderName: 'MetaRunners' }),
     ).resolves.toBe(true);
 
     expect(received).toHaveLength(1);
     expect(received[0].from).toBe('team@example.com');
     expect(received[0].to).toEqual(['athlete@example.com']);
-    expect(received[0].data).toContain('From: OpenAthlete <team@example.com>');
+    expect(received[0].data).toContain('From: MetaRunners <team@example.com>');
     expect(received[0].data).toContain('Subject: Hi');
     expect(received[0].data).toContain('<p>Hi</p>');
     expect(logins).toEqual([]);

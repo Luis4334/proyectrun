@@ -8,7 +8,7 @@ import { renderEmail } from '../core/layout';
 const translations = {
   ES: {
     title: 'Restablece tu contraseña',
-    preview: 'Restablece tu contraseña de OpenAthlete',
+    preview: 'Restablece tu contraseña de MetaRunners',
     description:
       'Hemos recibido una solicitud para restablecer tu contraseña. Pulsa el botón para crear una nueva.',
     buttonLabel: 'Elegir una nueva contraseña',
@@ -19,7 +19,7 @@ const translations = {
   },
   FR: {
     title: 'Réinitialiser votre mot de passe',
-    preview: 'Réinitialisez votre mot de passe OpenAthlete',
+    preview: 'Réinitialisez votre mot de passe MetaRunners',
     description:
       'Nous avons reçu une demande pour réinitialiser votre mot de passe. Cliquez sur le bouton ci-dessous pour créer un nouveau mot de passe.',
     buttonLabel: 'Choisir un nouveau mot de passe',
@@ -30,7 +30,7 @@ const translations = {
   },
   EN: {
     title: 'Reset your password',
-    preview: 'Reset your OpenAthlete password',
+    preview: 'Reset your MetaRunners password',
     description:
       'We received a request to reset your password. Click the button below to create a new password.',
     buttonLabel: 'Choose a new password',
@@ -40,7 +40,7 @@ const translations = {
   },
   IT: {
     title: 'Reimposta la tua password',
-    preview: 'Reimposta la tua password di OpenAthlete',
+    preview: 'Reimposta la tua password di MetaRunners',
     description:
       'Abbiamo ricevuto una richiesta di reimpostazione della tua password. Clicca sul pulsante qui sotto per crearne una nuova.',
     buttonLabel: 'Scegli una nuova password',
@@ -51,7 +51,7 @@ const translations = {
   },
   PT_BR: {
     title: 'Redefina sua senha',
-    preview: 'Redefina sua senha do OpenAthlete',
+    preview: 'Redefina sua senha do MetaRunners',
     description:
       'Recebemos uma solicitação para redefinir sua senha. Clique no botão abaixo para criar uma nova senha.',
     buttonLabel: 'Escolher uma nova senha',
@@ -61,7 +61,7 @@ const translations = {
   },
   DE: {
     title: 'Passwort zurücksetzen',
-    preview: 'Setze dein OpenAthlete-Passwort zurück',
+    preview: 'Setze dein MetaRunners-Passwort zurück',
     description:
       'Wir haben eine Anfrage zum Zurücksetzen deines Passworts erhalten. Klicke auf den Button unten, um ein neues Passwort festzulegen.',
     buttonLabel: 'Neues Passwort wählen',
@@ -72,7 +72,7 @@ const translations = {
   },
   PL: {
     title: 'Zresetuj hasło',
-    preview: 'Zresetuj swoje hasło do OpenAthlete',
+    preview: 'Zresetuj swoje hasło do MetaRunners',
     description:
       'Otrzymaliśmy prośbę o zresetowanie Twojego hasła. Kliknij przycisk poniżej, aby ustawić nowe hasło.',
     buttonLabel: 'Ustaw nowe hasło',
@@ -83,7 +83,7 @@ const translations = {
   },
   NL: {
     title: 'Wachtwoord opnieuw instellen',
-    preview: 'Stel je OpenAthlete-wachtwoord opnieuw in',
+    preview: 'Stel je MetaRunners-wachtwoord opnieuw in',
     description:
       'We hebben een verzoek ontvangen om je wachtwoord opnieuw in te stellen. Klik op de knop hieronder om een nieuw wachtwoord te kiezen.',
     buttonLabel: 'Nieuw wachtwoord kiezen',

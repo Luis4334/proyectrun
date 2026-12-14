@@ -123,7 +123,7 @@ test('takes a new account to the onboarding after another one logged out', async
   await submitSignUp(page);
 
   await expect(
-    page.getByRole('heading', { name: 'Welcome to OpenAthlete' }),
+    page.getByRole('heading', { name: 'Welcome to MetaRunners' }),
   ).toBeVisible();
   await expect(page.getByRole('button', { name: /^Train/ })).toBeVisible();
   await expect(page).toHaveURL(/\/dashboard\/onboarding/);
@@ -153,7 +153,7 @@ test('records where a new account came from, as the website link says', async ({
   );
   await submitSignUp(page);
   await expect(
-    page.getByRole('heading', { name: 'Welcome to OpenAthlete' }),
+    page.getByRole('heading', { name: 'Welcome to MetaRunners' }),
   ).toBeVisible();
   expect((await recorded).status()).toBe(204);
 
@@ -285,7 +285,7 @@ test('hands a connection started in the mobile app back to it', async ({
   );
 
   await expect(
-    page.getByRole('link', { name: 'Open OpenAthlete' }),
+    page.getByRole('link', { name: 'Open MetaRunners' }),
   ).toHaveAttribute(
     'href',
     'org.openathlete://auth/callback/STRAVA?state=openathlete-native&code=abc&scope=read',

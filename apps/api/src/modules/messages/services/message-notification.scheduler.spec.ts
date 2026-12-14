@@ -70,7 +70,7 @@ describe('MessageNotificationScheduler language', () => {
     expect(spanish.html).toContain('Abrir bandeja de entrada');
 
     const english = sentTo('lea@example.com');
-    expect(english.subject).toBe('New messages in your OpenAthlete inbox');
+    expect(english.subject).toBe('New messages in your MetaRunners inbox');
     expect(english.html).toContain('<html lang="en">');
 
     const portuguese = sentTo('bia@example.com');

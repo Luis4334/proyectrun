@@ -109,7 +109,7 @@ describe('UserService.completeOnboarding (PostgreSQL)', () => {
     );
   });
 
-  it('stores how the user heard of OpenAthlete', async () => {
+  it('stores how the user heard of MetaRunners', async () => {
     const { userId } = await service.createAccount({
       email: 'newcomer@example.com',
       password: 'Newcomer-Passw0rd',

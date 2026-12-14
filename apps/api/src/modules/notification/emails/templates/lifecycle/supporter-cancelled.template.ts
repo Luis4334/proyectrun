@@ -9,7 +9,7 @@ const translations = {
     subject: 'merci, et une question',
     preview: 'Une ligne en réponse me suffit.',
     thanks:
-      "Je vois que vous avez arrêté votre abonnement Supporter. Merci d'avoir soutenu OpenAthlete pendant ce temps, ça a compté.",
+      "Je vois que vous avez arrêté votre abonnement Supporter. Merci d'avoir soutenu MetaRunners pendant ce temps, ça a compté.",
     ask: "Si vous avez deux minutes : qu'est-ce qui vous a fait arrêter ? Le prix, une fonction qui manque, autre chose ? Une ligne en réponse me suffit, je lis tout.",
     free: 'Votre compte et vos données restent là, et tout continue de marcher gratuitement.',
   },
@@ -17,7 +17,7 @@ const translations = {
     subject: 'thank you, and a question',
     preview: 'One line in reply is plenty.',
     thanks:
-      'I see you ended your Supporter subscription. Thank you for backing OpenAthlete all this time, it mattered.',
+      'I see you ended your Supporter subscription. Thank you for backing MetaRunners all this time, it mattered.',
     ask: 'If you have two minutes: what made you stop? The price, a missing feature, something else? One line in reply is plenty, I read every reply.',
     free: 'Your account and your data stay, and everything keeps working for free.',
   },
@@ -25,7 +25,7 @@ const translations = {
     subject: 'grazie, e una domanda',
     preview: 'Mi basta una riga di risposta.',
     thanks:
-      'Vedo che hai interrotto l’abbonamento Supporter. Grazie per aver sostenuto OpenAthlete in questo periodo, è stato importante.',
+      'Vedo che hai interrotto l’abbonamento Supporter. Grazie per aver sostenuto MetaRunners in questo periodo, è stato importante.',
     ask: 'Se hai due minuti: cosa ti ha fatto smettere? Il prezzo, una funzione che manca, altro? Mi basta una riga di risposta, leggo tutto.',
     free: 'Il tuo account e i tuoi dati restano, e tutto continua a funzionare gratis.',
   },
@@ -33,7 +33,7 @@ const translations = {
     subject: 'gracias, y una pregunta',
     preview: 'Me basta con una línea de respuesta.',
     thanks:
-      'Veo que has cancelado tu suscripción Supporter. Gracias por apoyar OpenAthlete todo este tiempo, ha contado mucho.',
+      'Veo que has cancelado tu suscripción Supporter. Gracias por apoyar MetaRunners todo este tiempo, ha contado mucho.',
     ask: 'Si tienes dos minutos: ¿qué te hizo dejarlo? ¿El precio, una función que falta, otra cosa? Me basta con una línea de respuesta, las leo todas.',
     free: 'Tu cuenta y tus datos se quedan, y todo sigue funcionando gratis.',
   },
@@ -41,7 +41,7 @@ const translations = {
     subject: 'obrigado, e uma pergunta',
     preview: 'Uma linha de resposta já basta.',
     thanks:
-      'Vi que você encerrou sua assinatura Supporter. Obrigado por apoiar o OpenAthlete durante esse tempo, fez diferença.',
+      'Vi que você encerrou sua assinatura Supporter. Obrigado por apoiar o MetaRunners durante esse tempo, fez diferença.',
     ask: 'Se tiver dois minutos: o que fez você parar? O preço, uma função que falta, outra coisa? Uma linha de resposta já basta, eu leio todas.',
     free: 'Sua conta e seus dados continuam aqui, e tudo segue funcionando de graça.',
   },
@@ -49,7 +49,7 @@ const translations = {
     subject: 'danke, und eine Frage',
     preview: 'Eine Zeile als Antwort reicht völlig.',
     thanks:
-      'Ich sehe, dass du dein Supporter-Abo beendet hast. Danke, dass du OpenAthlete die ganze Zeit unterstützt hast, das hat viel bedeutet.',
+      'Ich sehe, dass du dein Supporter-Abo beendet hast. Danke, dass du MetaRunners die ganze Zeit unterstützt hast, das hat viel bedeutet.',
     ask: 'Wenn du zwei Minuten hast: Was hat dich zum Aufhören bewogen? Der Preis, eine fehlende Funktion, etwas anderes? Eine Zeile als Antwort reicht völlig, ich lese jede Antwort.',
     free: 'Dein Konto und deine Daten bleiben erhalten, und alles funktioniert weiterhin kostenlos.',
   },
@@ -57,7 +57,7 @@ const translations = {
     subject: 'dziękuję, i jedno pytanie',
     preview: 'Wystarczy mi jedna linijka odpowiedzi.',
     thanks:
-      'Widzę, że Twoja subskrypcja Supporter została zakończona. Dziękuję za wspieranie OpenAthlete przez cały ten czas, to naprawdę miało znaczenie.',
+      'Widzę, że Twoja subskrypcja Supporter została zakończona. Dziękuję za wspieranie MetaRunners przez cały ten czas, to naprawdę miało znaczenie.',
     ask: 'Jeśli masz dwie minuty: co było powodem rezygnacji? Cena, brakująca funkcja, coś innego? Wystarczy jedna linijka odpowiedzi, czytam każdą.',
     free: 'Twoje konto i dane zostają, a wszystko dalej działa za darmo.',
   },
@@ -65,7 +65,7 @@ const translations = {
     subject: 'bedankt, en een vraag',
     preview: 'Eén regel als antwoord is genoeg.',
     thanks:
-      'Ik zie dat je je Supporter-abonnement hebt beëindigd. Bedankt dat je OpenAthlete al die tijd hebt gesteund, dat betekende veel.',
+      'Ik zie dat je je Supporter-abonnement hebt beëindigd. Bedankt dat je MetaRunners al die tijd hebt gesteund, dat betekende veel.',
     ask: 'Heb je twee minuten? Waarom ben je gestopt? De prijs, een functie die ontbrak, iets anders? Eén regel als antwoord is genoeg, ik lees elk antwoord.',
     free: 'Je account en je gegevens blijven bestaan, en alles blijft gratis werken.',
   },

@@ -32,7 +32,8 @@ const MIN_CONTENT_LINES = 2;
  * Found in every description written, whatever its language: the block is
  * never written twice on one activity.
  */
-export const DESCRIPTION_SIGNATURE = /OpenAthlete · openathlete\.org/;
+export const DESCRIPTION_SIGNATURE =
+  /(?:OpenAthlete|MetaRunners) · openathlete\.org/;
 
 export function translationFor(language: string | null | undefined) {
   return (

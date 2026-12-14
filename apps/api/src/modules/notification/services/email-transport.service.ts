@@ -24,7 +24,7 @@ export interface OutgoingEmail {
   html: string;
   /** The same email in plain text, for clients and filters that read it */
   text?: string;
-  /** Default: EMAIL_FROM_NAME, else OpenAthlete */
+  /** Default: EMAIL_FROM_NAME, else MetaRunners */
   senderName?: string;
   /** Extra headers, such as List-Unsubscribe */
   headers?: Record<string, string>;
@@ -36,7 +36,7 @@ export interface OutgoingEmail {
   replyTo?: string;
 }
 
-const DEFAULT_SENDER_NAME = 'OpenAthlete';
+const DEFAULT_SENDER_NAME = 'MetaRunners';
 
 export type EmailTransportKind = 'resend' | 'brevo' | 'smtp';
 

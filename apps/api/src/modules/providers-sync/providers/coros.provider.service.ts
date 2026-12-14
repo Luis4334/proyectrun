@@ -232,7 +232,7 @@ export class CorosProviderService
     const { data } = await axios.post<{ client_id: string }>(
       `${issuer}/connect/register`,
       {
-        client_name: 'OpenAthlete',
+        client_name: 'MetaRunners',
         redirect_uris: [this.redirectUri],
         grant_types: ['authorization_code', 'refresh_token'],
         response_types: ['code'],

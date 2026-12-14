@@ -122,7 +122,7 @@ export class OAuthController {
         .status(400)
         .type('html')
         .send(
-          `<!doctype html><meta charset="utf-8"><title>OpenAthlete</title>` +
+          `<!doctype html><meta charset="utf-8"><title>MetaRunners</title>` +
             `<p>This connection request is invalid: ${escapeHtml(error.description)}.</p>`,
         );
     }
@@ -192,7 +192,7 @@ export class OAuthController {
       );
     } catch (error) {
       if (error instanceof OAuthError && error.status === 401) {
-        res.set('WWW-Authenticate', 'Basic realm="OpenAthlete"');
+        res.set('WWW-Authenticate', 'Basic realm="MetaRunners"');
       }
       this.sendError(res, error);
     }

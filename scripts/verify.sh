@@ -58,10 +58,18 @@ step prisma-client pnpm database run db:generate
 step shared-build pnpm shared build
 step translations bash -c 'pnpm web exec paraglide-js compile --project ./project.inlang --outdir ./src/paraglide && pnpm website translate'
 step locale-parity pnpm check:locale-parity
-step lint pnpm -r --parallel --no-bail --aggregate-output lint
-step type-check pnpm -r --parallel --no-bail --aggregate-output tsc:check
+CHECK_CONCURRENCY=(--parallel)
+TEST_CONCURRENCY=()
+TEST_ARGS=()
+if [[ -n "${VERIFY_WORKERS:-}" ]]; then
+  CHECK_CONCURRENCY=(--workspace-concurrency="$VERIFY_WORKERS")
+  TEST_CONCURRENCY=(--workspace-concurrency=1)
+  TEST_ARGS=(--maxWorkers="$VERIFY_WORKERS")
+fi
+step lint pnpm -r "${CHECK_CONCURRENCY[@]}" --no-bail --aggregate-output lint
+step type-check pnpm -r "${CHECK_CONCURRENCY[@]}" --no-bail --aggregate-output tsc:check
 # Date bucketing must not depend on the machine's timezone
-step unit-tests env TZ=America/New_York pnpm -r --no-bail --aggregate-output test
+step unit-tests env TZ=America/New_York pnpm -r "${TEST_CONCURRENCY[@]}" --no-bail --aggregate-output run test "${TEST_ARGS[@]}"
 
 if $BUILD; then
   step build-api pnpm api build

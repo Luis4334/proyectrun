@@ -133,7 +133,7 @@ export class CalendarFeedService {
     const appUrl = this.config.get('APP_URL', { infer: true });
 
     const calendar = ical({
-      name: 'OpenAthlete',
+      name: 'MetaRunners',
       timezone: 'UTC',
       method: ICalCalendarMethod.PUBLISH,
     });

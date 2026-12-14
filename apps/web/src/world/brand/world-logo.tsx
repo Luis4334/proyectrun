@@ -41,7 +41,7 @@ export function WorldLogo({
           ? ''
           : variant.startsWith('wordmark')
             ? 'World'
-            : 'OpenAthlete World'
+            : 'MetaRunners World'
       }
       className={cn('block h-auto select-none', className)}
       draggable={false}

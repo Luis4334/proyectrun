@@ -141,7 +141,7 @@ export class VirtualTrainer {
       .build();
     this.trainer = new VirtualPeripheral(
       'virtual-trainer',
-      'OpenAthlete Virtual Trainer',
+      'MetaRunners Virtual Trainer',
       new Map([
         [
           SERVICE.FITNESS_MACHINE,
@@ -165,7 +165,7 @@ export class VirtualTrainer {
     );
     this.heartRateMonitor = new VirtualPeripheral(
       'virtual-hrm',
-      'OpenAthlete Virtual HRM',
+      'MetaRunners Virtual HRM',
       new Map([
         [
           SERVICE.HEART_RATE,

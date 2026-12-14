@@ -126,5 +126,5 @@ export function screenTitle(pathname: string): string {
     questionnaires: m.questionnaires,
     'my-questionnaires': m.nav_tab_progress,
   };
-  return titles[sectionOf(pathname) ?? '']?.() ?? 'OpenAthlete';
+  return titles[sectionOf(pathname) ?? '']?.() ?? 'MetaRunners';
 }

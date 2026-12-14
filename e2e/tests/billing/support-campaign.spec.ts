@@ -27,7 +27,7 @@ test('a free account sees the campaign banner, and closes it for good', async ({
   // The calendar on a large screen, Today on a phone
   await page.goto('/dashboard');
   const banner = page.locator('[data-support-campaign]');
-  await expect(banner).toContainText('OpenAthlete is funded by its users');
+  await expect(banner).toContainText('MetaRunners is funded by its users');
   await expect(banner.getByRole('link', { name: 'Take part' })).toHaveAttribute(
     'href',
     '/dashboard/settings?tab=subscription&source=campaign_banner',

@@ -16,58 +16,58 @@ export type SupporterLine =
 const translations = {
   FR: {
     count: (n: string, goal: string) =>
-      `OpenAthlete vit sans pub ni investisseur, grâce à ses Supporters : ${n} sur un objectif de ${goal}.`,
+      `MetaRunners vit sans pub ni investisseur, grâce à ses Supporters : ${n} sur un objectif de ${goal}.`,
     coverage: (pct: string) =>
-      `Les Supporters couvrent ${pct}\u00a0% des frais d'OpenAthlete.`,
+      `Les Supporters couvrent ${pct}\u00a0% des frais d'MetaRunners.`,
     link: 'En savoir plus',
   },
   EN: {
     count: (n: string, goal: string) =>
-      `OpenAthlete runs without ads or investors, thanks to its Supporters: ${n} out of a goal of ${goal}.`,
+      `MetaRunners runs without ads or investors, thanks to its Supporters: ${n} out of a goal of ${goal}.`,
     coverage: (pct: string) =>
-      `Supporters cover ${pct}% of OpenAthlete's costs.`,
+      `Supporters cover ${pct}% of MetaRunners's costs.`,
     link: 'Learn more',
   },
   IT: {
     count: (n: string, goal: string) =>
-      `OpenAthlete vive senza pubblicità né investitori, grazie ai suoi Supporter: ${n} su un obiettivo di ${goal}.`,
+      `MetaRunners vive senza pubblicità né investitori, grazie ai suoi Supporter: ${n} su un obiettivo di ${goal}.`,
     coverage: (pct: string) =>
-      `I Supporter coprono il ${pct}% dei costi di OpenAthlete.`,
+      `I Supporter coprono il ${pct}% dei costi di MetaRunners.`,
     link: 'Scopri di più',
   },
   ES: {
     count: (n: string, goal: string) =>
-      `OpenAthlete vive sin publicidad ni inversores, gracias a sus Supporters: ${n} de un objetivo de ${goal}.`,
+      `MetaRunners vive sin publicidad ni inversores, gracias a sus Supporters: ${n} de un objetivo de ${goal}.`,
     coverage: (pct: string) =>
-      `Los Supporters cubren el ${pct}\u00a0% de los gastos de OpenAthlete.`,
+      `Los Supporters cubren el ${pct}\u00a0% de los gastos de MetaRunners.`,
     link: 'Saber más',
   },
   PT_BR: {
     count: (n: string, goal: string) =>
-      `O OpenAthlete vive sem anúncios nem investidores, graças aos seus Supporters: ${n} de uma meta de ${goal}.`,
+      `O MetaRunners vive sem anúncios nem investidores, graças aos seus Supporters: ${n} de uma meta de ${goal}.`,
     coverage: (pct: string) =>
-      `Os Supporters cobrem ${pct}% dos custos do OpenAthlete.`,
+      `Os Supporters cobrem ${pct}% dos custos do MetaRunners.`,
     link: 'Saiba mais',
   },
   DE: {
     count: (n: string, goal: string) =>
-      `OpenAthlete lebt ohne Werbung und ohne Investoren, dank seiner Supporter: ${n} von einem Ziel von ${goal}.`,
+      `MetaRunners lebt ohne Werbung und ohne Investoren, dank seiner Supporter: ${n} von einem Ziel von ${goal}.`,
     coverage: (pct: string) =>
-      `Die Supporter decken ${pct}\u00a0% der Kosten von OpenAthlete.`,
+      `Die Supporter decken ${pct}\u00a0% der Kosten von MetaRunners.`,
     link: 'Mehr erfahren',
   },
   PL: {
     count: (n: string, goal: string) =>
-      `OpenAthlete działa bez reklam i inwestorów, dzięki swoim Supporterom: ${n} przy celu ${goal}.`,
+      `MetaRunners działa bez reklam i inwestorów, dzięki swoim Supporterom: ${n} przy celu ${goal}.`,
     coverage: (pct: string) =>
-      `Supporterzy pokrywają ${pct}% kosztów OpenAthlete.`,
+      `Supporterzy pokrywają ${pct}% kosztów MetaRunners.`,
     link: 'Dowiedz się więcej',
   },
   NL: {
     count: (n: string, goal: string) =>
-      `OpenAthlete draait zonder advertenties of investeerders, dankzij zijn Supporters: ${n} van een doel van ${goal}.`,
+      `MetaRunners draait zonder advertenties of investeerders, dankzij zijn Supporters: ${n} van een doel van ${goal}.`,
     coverage: (pct: string) =>
-      `Supporters dekken ${pct}% van de kosten van OpenAthlete.`,
+      `Supporters dekken ${pct}% van de kosten van MetaRunners.`,
     link: 'Meer weten',
   },
 } satisfies Record<EmailLanguage, unknown>;

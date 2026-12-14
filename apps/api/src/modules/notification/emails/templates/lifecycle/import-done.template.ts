@@ -33,7 +33,7 @@ const translations = {
         : `Votre prochaine course, ${race}, est dans ${days} jours. Le calendrier la compte déjà.`,
     raceButton: 'Ouvrir mon calendrier',
     noRace:
-      "Étape suivante : ajoutez votre prochaine course dans le calendrier. OpenAthlete compte les semaines qui restent, et vous pouvez construire votre plan jusqu'au jour J.",
+      "Étape suivante : ajoutez votre prochaine course dans le calendrier. MetaRunners compte les semaines qui restent, et vous pouvez construire votre plan jusqu'au jour J.",
     noRaceButton: 'Ajouter ma course',
   },
   EN: {
@@ -52,7 +52,7 @@ const translations = {
         : `Your next race, ${race}, is ${days} days away. The calendar already counts down to it.`,
     raceButton: 'Open my calendar',
     noRace:
-      'Next step: add your next race to the calendar. OpenAthlete counts the weeks left, and you can build your plan up to race day.',
+      'Next step: add your next race to the calendar. MetaRunners counts the weeks left, and you can build your plan up to race day.',
     noRaceButton: 'Add my race',
   },
   IT: {
@@ -71,7 +71,7 @@ const translations = {
         : `La tua prossima gara, ${race}, è tra ${days} giorni. Il calendario la conta già.`,
     raceButton: 'Apri il mio calendario',
     noRace:
-      'Prossimo passo: aggiungi la tua prossima gara al calendario. OpenAthlete conta le settimane che mancano e puoi costruire il tuo piano fino al giorno della gara.',
+      'Prossimo passo: aggiungi la tua prossima gara al calendario. MetaRunners conta le settimane che mancano e puoi costruire il tuo piano fino al giorno della gara.',
     noRaceButton: 'Aggiungi la mia gara',
   },
   ES: {
@@ -89,7 +89,7 @@ const translations = {
         : `Tu próxima carrera, ${race}, es dentro de ${days} días. El calendario ya lleva la cuenta.`,
     raceButton: 'Abrir mi calendario',
     noRace:
-      'Siguiente paso: añade tu próxima carrera al calendario. OpenAthlete cuenta las semanas que faltan y puedes preparar tu plan hasta el día de la carrera.',
+      'Siguiente paso: añade tu próxima carrera al calendario. MetaRunners cuenta las semanas que faltan y puedes preparar tu plan hasta el día de la carrera.',
     noRaceButton: 'Añadir mi carrera',
   },
   PT_BR: {
@@ -107,7 +107,7 @@ const translations = {
         : `Sua próxima prova, ${race}, é daqui a ${days} dias. O calendário já faz a contagem.`,
     raceButton: 'Abrir meu calendário',
     noRace:
-      'Próximo passo: adicione sua próxima prova ao calendário. O OpenAthlete conta as semanas que faltam e você pode montar seu plano até o dia da prova.',
+      'Próximo passo: adicione sua próxima prova ao calendário. O MetaRunners conta as semanas que faltam e você pode montar seu plano até o dia da prova.',
     noRaceButton: 'Adicionar minha prova',
   },
   DE: {
@@ -126,7 +126,7 @@ const translations = {
         : `Dein nächster Wettkampf, ${race}, ist in ${days} Tagen. Der Kalender zählt schon die Tage.`,
     raceButton: 'Kalender öffnen',
     noRace:
-      'Nächster Schritt: Trag deinen nächsten Wettkampf in den Kalender ein. OpenAthlete zählt die verbleibenden Wochen, und du kannst deinen Plan bis zum Wettkampftag aufbauen.',
+      'Nächster Schritt: Trag deinen nächsten Wettkampf in den Kalender ein. MetaRunners zählt die verbleibenden Wochen, und du kannst deinen Plan bis zum Wettkampftag aufbauen.',
     noRaceButton: 'Wettkampf hinzufügen',
   },
   PL: {
@@ -149,7 +149,7 @@ const translations = {
         : `Twój najbliższy start, ${race}, za ${days} dni. Kalendarz już odlicza.`,
     raceButton: 'Otwórz kalendarz',
     noRace:
-      'Następny krok: dodaj swój najbliższy start do kalendarza. OpenAthlete policzy pozostałe tygodnie, a Ty zbudujesz plan aż do dnia zawodów.',
+      'Następny krok: dodaj swój najbliższy start do kalendarza. MetaRunners policzy pozostałe tygodnie, a Ty zbudujesz plan aż do dnia zawodów.',
     noRaceButton: 'Dodaj start',
   },
   NL: {
@@ -168,7 +168,7 @@ const translations = {
         : `Je volgende wedstrijd, ${race}, is over ${days} dagen. De agenda telt al af.`,
     raceButton: 'Mijn agenda openen',
     noRace:
-      'Volgende stap: zet je volgende wedstrijd in de agenda. OpenAthlete telt de resterende weken, en jij bouwt je plan op tot de wedstrijddag.',
+      'Volgende stap: zet je volgende wedstrijd in de agenda. MetaRunners telt de resterende weken, en jij bouwt je plan op tot de wedstrijddag.',
     noRaceButton: 'Wedstrijd toevoegen',
   },
 } satisfies Record<EmailLanguage, unknown>;

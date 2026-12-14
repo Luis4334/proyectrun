@@ -139,7 +139,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'RPE visé',
     estimatedLoad: 'Charge estimée',
     workout: 'Déroulé',
-    openInApp: 'Ouvrir dans OpenAthlete',
+    openInApp: 'Ouvrir dans MetaRunners',
     lapButton: 'bouton Lap',
     reps: 'répétitions',
     steps: {
@@ -164,7 +164,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'Target RPE',
     estimatedLoad: 'Estimated load',
     workout: 'Workout',
-    openInApp: 'Open in OpenAthlete',
+    openInApp: 'Open in MetaRunners',
     lapButton: 'lap button',
     reps: 'reps',
     steps: {
@@ -189,7 +189,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'RPE previsto',
     estimatedLoad: 'Carico stimato',
     workout: 'Allenamento',
-    openInApp: 'Apri in OpenAthlete',
+    openInApp: 'Apri in MetaRunners',
     lapButton: 'tasto Lap',
     reps: 'ripetizioni',
     steps: {
@@ -214,7 +214,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'RPE previsto',
     estimatedLoad: 'Carga estimada',
     workout: 'Entrenamiento',
-    openInApp: 'Abrir en OpenAthlete',
+    openInApp: 'Abrir en MetaRunners',
     lapButton: 'botón Lap',
     reps: 'repeticiones',
     steps: {
@@ -239,7 +239,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'RPE previsto',
     estimatedLoad: 'Carga estimada',
     workout: 'Treino',
-    openInApp: 'Abrir no OpenAthlete',
+    openInApp: 'Abrir no MetaRunners',
     lapButton: 'botão Lap',
     reps: 'repetições',
     steps: {
@@ -264,7 +264,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'Ziel-RPE',
     estimatedLoad: 'Geschätzte Belastung',
     workout: 'Ablauf',
-    openInApp: 'In OpenAthlete öffnen',
+    openInApp: 'In MetaRunners öffnen',
     lapButton: 'Lap-Taste',
     reps: 'Wiederholungen',
     steps: {
@@ -289,7 +289,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'Docelowe RPE',
     estimatedLoad: 'Szacowane obciążenie',
     workout: 'Przebieg',
-    openInApp: 'Otwórz w OpenAthlete',
+    openInApp: 'Otwórz w MetaRunners',
     lapButton: 'przycisk Lap',
     reps: 'powt.',
     steps: {
@@ -314,7 +314,7 @@ const LABELS: Record<Language, Labels> = {
     targetRpe: 'Doel-RPE',
     estimatedLoad: 'Geschatte belasting',
     workout: 'Opbouw',
-    openInApp: 'Openen in OpenAthlete',
+    openInApp: 'Openen in MetaRunners',
     lapButton: 'Lap-knop',
     reps: 'herhalingen',
     steps: {

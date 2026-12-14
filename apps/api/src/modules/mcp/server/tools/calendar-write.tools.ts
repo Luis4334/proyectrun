@@ -402,7 +402,7 @@ export const registerCalendarWriteTools: ToolRegistrar = (
     {
       title: 'Plan sessions',
       description:
-        "Adds trainings (with structured workouts), races and notes to the athlete's calendar, up to 60 at once: a whole training block in one call. All are saved or none. Watches synced with OpenAthlete get the workouts of the coming days.",
+        "Adds trainings (with structured workouts), races and notes to the athlete's calendar, up to 60 at once: a whole training block in one call. All are saved or none. Watches synced with MetaRunners get the workouts of the coming days.",
       inputSchema: {
         athleteId: athleteIdInput,
         sessions: z.array(sessionInput).min(1).max(60),

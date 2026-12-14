@@ -1,8 +1,8 @@
 import type { CapacitorConfig } from '@capacitor/cli';
 
 const config: CapacitorConfig = {
-  appId: 'org.openathlete',
-  appName: 'OpenAthlete',
+  appId: 'org.metarunners',
+  appName: 'MetaRunners by Coach Luis',
   webDir: 'dist',
   server: {
     // Use https scheme for native apps

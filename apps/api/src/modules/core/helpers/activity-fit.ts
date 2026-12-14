@@ -140,7 +140,7 @@ export function activityToFit(
     type: FILE_ACTIVITY,
     manufacturer: MANUFACTURER_DEVELOPMENT,
     product: 0,
-    productName: 'OpenAthlete',
+    productName: 'MetaRunners',
     timeCreated: fitTime(start),
   });
   if (activity.garminDevice) {

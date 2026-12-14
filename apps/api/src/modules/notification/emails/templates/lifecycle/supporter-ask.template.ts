@@ -14,11 +14,11 @@ import { supportersCoverSentence } from './support-letter.template';
 const translations = {
   FR: {
     subject: 'une demande, une seule fois',
-    preview: "OpenAthlete n'a ni investisseur ni publicité.",
+    preview: "MetaRunners n'a ni investisseur ni publicité.",
     since: (weeks: string, sessions: string) =>
-      `Vos séances arrivent sur OpenAthlete depuis ${weeks} semaines, ${sessions} en tout. Je vous écris une seule fois à ce sujet.`,
+      `Vos séances arrivent sur MetaRunners depuis ${weeks} semaines, ${sessions} en tout. Je vous écris une seule fois à ce sujet.`,
     sessions: (n: string) => `${n} séances`,
-    why: "OpenAthlete n'a ni investisseur ni publicité, et ne vend pas vos données. Je le développe seul, et ce sont les Supporters qui paient les serveurs, la synchro des montres et l'IA.",
+    why: "MetaRunners n'a ni investisseur ni publicité, et ne vend pas vos données. Je le développe seul, et ce sont les Supporters qui paient les serveurs, la synchro des montres et l'IA.",
     count: (n: number, goal: string) =>
       n === 0
         ? `L'objectif : ${goal} Supporters, de quoi tout couvrir et consacrer plus de temps au projet.`
@@ -35,11 +35,11 @@ const translations = {
   },
   EN: {
     subject: 'one request, just once',
-    preview: 'OpenAthlete has no investors and no ads.',
+    preview: 'MetaRunners has no investors and no ads.',
     since: (weeks: string, sessions: string) =>
-      `Your sessions have been coming into OpenAthlete for ${weeks} weeks, ${sessions} in all. I'm writing to you about this once.`,
+      `Your sessions have been coming into MetaRunners for ${weeks} weeks, ${sessions} in all. I'm writing to you about this once.`,
     sessions: (n: string) => `${n} sessions`,
-    why: 'OpenAthlete has no investors and no ads, and does not sell your data. I build it on my own, and Supporters pay for the servers, the watch sync and the AI.',
+    why: 'MetaRunners has no investors and no ads, and does not sell your data. I build it on my own, and Supporters pay for the servers, the watch sync and the AI.',
     count: (n: number, goal: string) =>
       n === 0
         ? `The goal: ${goal} Supporters, enough to cover everything and give the project more time.`
@@ -56,11 +56,11 @@ const translations = {
   },
   IT: {
     subject: 'una richiesta, una volta sola',
-    preview: 'OpenAthlete non ha investitori né pubblicità.',
+    preview: 'MetaRunners non ha investitori né pubblicità.',
     since: (weeks: string, sessions: string) =>
-      `Le tue sessioni arrivano su OpenAthlete da ${weeks} settimane, ${sessions} in tutto. Ti scrivo una volta sola a questo proposito.`,
+      `Le tue sessioni arrivano su MetaRunners da ${weeks} settimane, ${sessions} in tutto. Ti scrivo una volta sola a questo proposito.`,
     sessions: (n: string) => `${n} sessioni`,
-    why: 'OpenAthlete non ha investitori né pubblicità, e non vende i tuoi dati. Lo sviluppo da solo, e sono i Supporter a pagare i server, la sincronizzazione degli orologi e l’IA.',
+    why: 'MetaRunners non ha investitori né pubblicità, e non vende i tuoi dati. Lo sviluppo da solo, e sono i Supporter a pagare i server, la sincronizzazione degli orologi e l’IA.',
     count: (n: number, goal: string) =>
       n === 0
         ? `L’obiettivo: ${goal} Supporter, abbastanza per coprire tutto e dedicare più tempo al progetto.`
@@ -77,11 +77,11 @@ const translations = {
   },
   ES: {
     subject: 'una petición, una sola vez',
-    preview: 'OpenAthlete no tiene inversores ni publicidad.',
+    preview: 'MetaRunners no tiene inversores ni publicidad.',
     since: (weeks: string, sessions: string) =>
-      `Tus sesiones llegan a OpenAthlete desde hace ${weeks} semanas, ${sessions} en total. Te escribo sobre esto una sola vez.`,
+      `Tus sesiones llegan a MetaRunners desde hace ${weeks} semanas, ${sessions} en total. Te escribo sobre esto una sola vez.`,
     sessions: (n: string) => `${n} sesiones`,
-    why: 'OpenAthlete no tiene inversores ni publicidad, y no vende tus datos. Lo desarrollo solo, y son los Supporters quienes pagan los servidores, la sincronización de los relojes y la IA.',
+    why: 'MetaRunners no tiene inversores ni publicidad, y no vende tus datos. Lo desarrollo solo, y son los Supporters quienes pagan los servidores, la sincronización de los relojes y la IA.',
     count: (n: number, goal: string) =>
       n === 0
         ? `El objetivo: ${goal} Supporters, suficiente para cubrirlo todo y dedicar más tiempo al proyecto.`
@@ -98,11 +98,11 @@ const translations = {
   },
   PT_BR: {
     subject: 'um pedido, uma vez só',
-    preview: 'O OpenAthlete não tem investidores nem anúncios.',
+    preview: 'O MetaRunners não tem investidores nem anúncios.',
     since: (weeks: string, sessions: string) =>
-      `Seus treinos chegam ao OpenAthlete há ${weeks} semanas, ${sessions} no total. Escrevo sobre isso uma vez só.`,
+      `Seus treinos chegam ao MetaRunners há ${weeks} semanas, ${sessions} no total. Escrevo sobre isso uma vez só.`,
     sessions: (n: string) => `${n} treinos`,
-    why: 'O OpenAthlete não tem investidores nem anúncios, e não vende seus dados. Eu desenvolvo sozinho, e são os Supporters que pagam os servidores, a sincronização dos relógios e a IA.',
+    why: 'O MetaRunners não tem investidores nem anúncios, e não vende seus dados. Eu desenvolvo sozinho, e são os Supporters que pagam os servidores, a sincronização dos relógios e a IA.',
     count: (n: number, goal: string) =>
       n === 0
         ? `A meta: ${goal} Supporters, o suficiente para cobrir tudo e dedicar mais tempo ao projeto.`
@@ -119,11 +119,11 @@ const translations = {
   },
   DE: {
     subject: 'eine Bitte, nur dieses eine Mal',
-    preview: 'OpenAthlete hat weder Investoren noch Werbung.',
+    preview: 'MetaRunners hat weder Investoren noch Werbung.',
     since: (weeks: string, sessions: string) =>
-      `Deine Aktivitäten landen seit ${weeks} Wochen in OpenAthlete, insgesamt ${sessions}. Ich schreibe dir deswegen nur ein einziges Mal.`,
+      `Deine Aktivitäten landen seit ${weeks} Wochen in MetaRunners, insgesamt ${sessions}. Ich schreibe dir deswegen nur ein einziges Mal.`,
     sessions: (n: string) => `${n} Aktivitäten`,
-    why: 'OpenAthlete hat weder Investoren noch Werbung und verkauft deine Daten nicht. Ich entwickle es allein, und die Supporter bezahlen die Server, die Synchronisierung der Uhren und die KI.',
+    why: 'MetaRunners hat weder Investoren noch Werbung und verkauft deine Daten nicht. Ich entwickle es allein, und die Supporter bezahlen die Server, die Synchronisierung der Uhren und die KI.',
     count: (n: number, goal: string) =>
       n === 0
         ? `Das Ziel: ${goal} Supporter, genug, um alles zu decken und dem Projekt mehr Zeit zu widmen.`
@@ -140,12 +140,12 @@ const translations = {
   },
   PL: {
     subject: 'jedna prośba, tylko raz',
-    preview: 'OpenAthlete nie ma inwestorów ani reklam.',
+    preview: 'MetaRunners nie ma inwestorów ani reklam.',
     since: (weeks: string, sessions: string) =>
-      `Twoje treningi trafiają do OpenAthlete od ${weeks} tygodni, łącznie ${sessions}. Piszę do Ciebie w tej sprawie tylko ten jeden raz.`,
+      `Twoje treningi trafiają do MetaRunners od ${weeks} tygodni, łącznie ${sessions}. Piszę do Ciebie w tej sprawie tylko ten jeden raz.`,
     sessions: (n: string) =>
       `${n} ${polishPlural(n, 'trening', 'treningi', 'treningów')}`,
-    why: 'OpenAthlete nie ma inwestorów ani reklam i nie sprzedaje Twoich danych. Rozwijam go sam, a Supporterzy płacą za serwery, synchronizację zegarków i AI.',
+    why: 'MetaRunners nie ma inwestorów ani reklam i nie sprzedaje Twoich danych. Rozwijam go sam, a Supporterzy płacą za serwery, synchronizację zegarków i AI.',
     count: (n: number, goal: string) =>
       n === 0
         ? `Cel: ${goal} Supporterów, tylu, by pokryć wszystkie koszty i dać projektowi więcej czasu.`
@@ -162,11 +162,11 @@ const translations = {
   },
   NL: {
     subject: 'één verzoek, maar één keer',
-    preview: 'OpenAthlete heeft geen investeerders en geen advertenties.',
+    preview: 'MetaRunners heeft geen investeerders en geen advertenties.',
     since: (weeks: string, sessions: string) =>
-      `Je trainingen komen al ${weeks} weken binnen in OpenAthlete, ${sessions} in totaal. Ik schrijf je hierover maar één keer.`,
+      `Je trainingen komen al ${weeks} weken binnen in MetaRunners, ${sessions} in totaal. Ik schrijf je hierover maar één keer.`,
     sessions: (n: string) => `${n} trainingen`,
-    why: 'OpenAthlete heeft geen investeerders en geen advertenties, en verkoopt je gegevens niet. Ik bouw het in mijn eentje, en Supporters betalen de servers, de synchronisatie met horloges en de AI.',
+    why: 'MetaRunners heeft geen investeerders en geen advertenties, en verkoopt je gegevens niet. Ik bouw het in mijn eentje, en Supporters betalen de servers, de synchronisatie met horloges en de AI.',
     count: (n: number, goal: string) =>
       n === 0
         ? `Het doel: ${goal} Supporters, genoeg om alles te dekken en het project meer tijd te geven.`

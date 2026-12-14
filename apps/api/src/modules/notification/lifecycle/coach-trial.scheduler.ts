@@ -329,7 +329,7 @@ export class CoachTrialScheduler {
           : kind === 'COACH_TRIAL_STARTED'
             ? buildCoachTrialStartedEmail(props)
             : buildCoachTrialEndingEmail(props);
-      const instance = this.config.get('EMAIL_FROM_NAME') || 'OpenAthlete';
+      const instance = this.config.get('EMAIL_FROM_NAME') || 'MetaRunners';
       await this.transport.send({
         to: user.email,
         subject: email.subject,

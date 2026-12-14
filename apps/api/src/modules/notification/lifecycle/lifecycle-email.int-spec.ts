@@ -135,7 +135,7 @@ describe('lifecycle emails (PostgreSQL)', () => {
     expect(sent).toHaveLength(1);
     expect(sent[0].to).toBe('runner1@example.com');
     expect(sent[0].subject).toBe("Your watch isn't connected yet");
-    expect(sent[0].senderName).toBe('Tristan · OpenAthlete');
+    expect(sent[0].senderName).toBe('Tristan · MetaRunners');
     expect(sent[0].headers).toEqual({
       'List-Unsubscribe': expect.stringMatching(
         new RegExp(
@@ -324,7 +324,7 @@ describe('lifecycle emails (PostgreSQL)', () => {
       sent.find((email) => email.to === emails.get(userId))?.text;
     // 50 € a year is 3.47 € a month before VAT, of 10 € of costs
     expect(textTo(user.userId)).toContain(
-      "Supporters cover 34% of OpenAthlete's costs.",
+      "Supporters cover 34% of MetaRunners's costs.",
     );
     expect(textTo(user.userId)).toContain('tab=subscription');
     expect(textTo(other.userId)).not.toContain('Supporters');
@@ -519,7 +519,7 @@ describe('lifecycle emails (PostgreSQL)', () => {
       expect(await scheduler.sendLifecycleEmails(LETTER_DAY)).toBe(1);
 
       const [letter] = sent;
-      expect(letter.subject).toBe('Why OpenAthlete will never show you an ad');
+      expect(letter.subject).toBe('Why MetaRunners will never show you an ad');
       expect(letter.text).toContain('Hi Ana,');
       expect(letter.text).toContain('synced 2 of your activities');
       expect(letter.text).toContain('Today they cover 6% of the costs.');
@@ -529,7 +529,7 @@ describe('lifecycle emails (PostgreSQL)', () => {
       expect(letter.text).not.toContain('just once');
       expect(letter.text).toContain('source=support_letter');
       expect(letter.text).toContain(
-        'You get this email once a year because you use OpenAthlete.',
+        'You get this email once a year because you use MetaRunners.',
       );
       expect(letter.headers?.['List-Unsubscribe']).toContain(
         '/emails/unsubscribe?token=',

@@ -528,7 +528,7 @@ export class ProviderOAuthController {
             type: 'boolean',
             example: true,
             description:
-              "Whether OpenAthlete's analysis is written into new activities' descriptions (Strava)",
+              "Whether MetaRunners's analysis is written into new activities' descriptions (Strava)",
           },
           activityDescriptionLanguage: {
             type: 'string',
@@ -650,7 +650,7 @@ export class ProviderOAuthController {
         activityDescriptionEnabled: {
           type: 'boolean',
           description:
-            "Enable/disable writing OpenAthlete's analysis into new activities' descriptions (Strava). Enabling needs a connection that allows editing activities",
+            "Enable/disable writing MetaRunners's analysis into new activities' descriptions (Strava). Enabling needs a connection that allows editing activities",
           example: true,
         },
         activityDescriptionLanguage: {
@@ -875,7 +875,7 @@ export class ProviderOAuthController {
       !garminSharesHistory(account.scopes)
     ) {
       throw new BadRequestException(
-        'This Garmin user does not share their history with OpenAthlete',
+        'This Garmin user does not share their history with MetaRunners',
       );
     }
 

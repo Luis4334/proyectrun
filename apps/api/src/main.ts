@@ -86,8 +86,8 @@ async function bootstrap() {
 
   // Swagger configuration
   const config = new DocumentBuilder()
-    .setTitle('OpenAthlete API')
-    .setDescription('API documentation for OpenAthlete')
+    .setTitle('MetaRunners API')
+    .setDescription('API documentation for MetaRunners')
     .setVersion('1.0')
     .addBearerAuth()
     .build();

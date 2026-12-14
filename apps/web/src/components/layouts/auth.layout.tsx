@@ -1,5 +1,5 @@
 import authBackground from '@/assets/images/auth/background.webp';
-import whiteLogoSrc from '@/assets/logos/logo_white.svg';
+import whiteMarkSrc from '@/assets/logos/metarunners-white-mark.png';
 import { LanguageSwitcher } from '@/components/language-switcher';
 import { Button } from '@/components/ui/button';
 import { m } from '@/paraglide/messages';
@@ -25,10 +25,14 @@ export function AuthLayout({ children }: P) {
               to={websiteUrl}
               className="flex items-center gap-2 font-medium"
             >
-              <div className="flex h-8 w-8 items-center justify-center rounded-md bg-[var(--oa-bg)] text-primary-foreground">
-                <img src={whiteLogoSrc} alt={m.ui_logo()} className="h-6 w-6" />
+              <div className="flex h-8 w-auto items-center justify-center rounded-md bg-[var(--oa-bg)] px-2 text-primary-foreground">
+                <img
+                  src={whiteMarkSrc}
+                  alt={m.ui_logo()}
+                  className="h-5 w-auto object-contain"
+                />
               </div>
-              OpenAthlete
+              MetaRunners
             </Link>
           </div>
           <div className="flex items-center gap-2">

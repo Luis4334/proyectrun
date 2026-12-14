@@ -66,7 +66,7 @@ export function RecapSlide({
         <header className="yr-share-head">
           <span className="yr-share-brand">
             <BrandLogoLayers />
-            OpenAthlete
+            MetaRunners
           </span>
           <span className="yr-share-year">{review.year}</span>
         </header>

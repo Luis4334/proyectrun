@@ -19,17 +19,17 @@ describe('the letter of the support campaign', () => {
     const email = buildSupportLetterEmail({ ...props, language: 'FR' });
 
     expect(email.subject).toBe(
-      'Pourquoi OpenAthlete ne vous montrera jamais de pub',
+      'Pourquoi MetaRunners ne vous montrera jamais de pub',
     );
     expect(email.text).toContain('Bonjour Ana,');
     // Whatever space the locale puts in a number or before a percent sign
     expect(email.text).toMatch(
-      /Cette année, OpenAthlete a synchronisé 1\s234 de vos activités\. Les serveurs, la synchro Garmin, COROS et Suunto, et le temps que j'y passe sont financés par une poignée de Supporters\. Ils couvrent aujourd'hui 34\s% des frais\./,
+      /Cette année, MetaRunners a synchronisé 1\s234 de vos activités\. Les serveurs, la synchro Garmin, COROS et Suunto, et le temps que j'y passe sont financés par une poignée de Supporters\. Ils couvrent aujourd'hui 34\s% des frais\./,
     );
     expect(email.text).toMatch(
       /aidez-le à rester libre en 2027\. 50 € pour l'année, ou 50 € une seule fois, sans abonnement\./,
     );
-    expect(email.text).toContain('Je soutiens OpenAthlete pour 2027');
+    expect(email.text).toContain('Je soutiens MetaRunners pour 2027');
     expect(email.text).toContain(props.subscriptionUrl);
     expect(email.text).toContain("Merci d'être là,");
     expect(email.text).toContain('Tristan');

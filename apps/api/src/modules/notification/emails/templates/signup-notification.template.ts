@@ -11,8 +11,8 @@ const translations = {
     preview: 'Se acaba de crear una nueva cuenta.',
     intro: (name?: string) =>
       name
-        ? `${name} se ha registrado en OpenAthlete.`
-        : 'Una nueva persona se ha registrado en OpenAthlete.',
+        ? `${name} se ha registrado en MetaRunners.`
+        : 'Una nueva persona se ha registrado en MetaRunners.',
     emailLabel: 'Correo electrónico',
     nameLabel: 'Nombre completo',
     followUp:
@@ -24,8 +24,8 @@ const translations = {
     preview: 'Un nouvel utilisateur vient de créer un compte.',
     intro: (name?: string) =>
       name
-        ? `${name} vient de s'inscrire sur OpenAthlete.`
-        : 'Un nouvel utilisateur vient de s’inscrire sur OpenAthlete.',
+        ? `${name} vient de s'inscrire sur MetaRunners.`
+        : 'Un nouvel utilisateur vient de s’inscrire sur MetaRunners.',
     emailLabel: 'Email',
     nameLabel: 'Nom complet',
     followUp:
@@ -37,8 +37,8 @@ const translations = {
     preview: 'A new user just created an account.',
     intro: (name?: string) =>
       name
-        ? `${name} just signed up for OpenAthlete.`
-        : 'A new user just signed up for OpenAthlete.',
+        ? `${name} just signed up for MetaRunners.`
+        : 'A new user just signed up for MetaRunners.',
     emailLabel: 'Email',
     nameLabel: 'Full name',
     followUp:
@@ -50,8 +50,8 @@ const translations = {
     preview: 'Un nuovo utente ha appena creato un account.',
     intro: (name?: string) =>
       name
-        ? `${name} si è appena iscritto a OpenAthlete.`
-        : 'Un nuovo utente si è appena iscritto a OpenAthlete.',
+        ? `${name} si è appena iscritto a MetaRunners.`
+        : 'Un nuovo utente si è appena iscritto a MetaRunners.',
     emailLabel: 'Email',
     nameLabel: 'Nome completo',
     followUp:
@@ -63,8 +63,8 @@ const translations = {
     preview: 'Uma nova conta foi criada.',
     intro: (name?: string) =>
       name
-        ? `${name} acabou de se cadastrar no OpenAthlete.`
-        : 'Uma nova pessoa acabou de se cadastrar no OpenAthlete.',
+        ? `${name} acabou de se cadastrar no MetaRunners.`
+        : 'Uma nova pessoa acabou de se cadastrar no MetaRunners.',
     emailLabel: 'E-mail',
     nameLabel: 'Nome completo',
     followUp:
@@ -76,8 +76,8 @@ const translations = {
     preview: 'Gerade hat jemand ein Konto erstellt.',
     intro: (name?: string) =>
       name
-        ? `${name} hat sich gerade bei OpenAthlete registriert.`
-        : 'Gerade hat sich jemand bei OpenAthlete registriert.',
+        ? `${name} hat sich gerade bei MetaRunners registriert.`
+        : 'Gerade hat sich jemand bei MetaRunners registriert.',
     emailLabel: 'E-Mail',
     nameLabel: 'Vollständiger Name',
     followUp:
@@ -89,8 +89,8 @@ const translations = {
     preview: 'Nowy użytkownik właśnie założył konto.',
     intro: (name?: string) =>
       name
-        ? `${name} właśnie zarejestrował się w OpenAthlete.`
-        : 'Nowy użytkownik właśnie zarejestrował się w OpenAthlete.',
+        ? `${name} właśnie zarejestrował się w MetaRunners.`
+        : 'Nowy użytkownik właśnie zarejestrował się w MetaRunners.',
     emailLabel: 'E-mail',
     nameLabel: 'Imię i nazwisko',
     followUp:
@@ -102,8 +102,8 @@ const translations = {
     preview: 'Er heeft net iemand een account aangemaakt.',
     intro: (name?: string) =>
       name
-        ? `${name} heeft zich net aangemeld bij OpenAthlete.`
-        : 'Er heeft zich net iemand aangemeld bij OpenAthlete.',
+        ? `${name} heeft zich net aangemeld bij MetaRunners.`
+        : 'Er heeft zich net iemand aangemeld bij MetaRunners.',
     emailLabel: 'E-mail',
     nameLabel: 'Volledige naam',
     followUp:

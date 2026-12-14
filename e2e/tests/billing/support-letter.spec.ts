@@ -32,9 +32,9 @@ test('the letter comes once to an account that knows the app, and leads to the o
   const dialog = page.locator('[data-support-letter]');
   await expect(dialog).toBeVisible();
   await expect(dialog).toContainText(
-    'Why OpenAthlete will never show you an ad',
+    'Why MetaRunners will never show you an ad',
   );
-  await expect(dialog).toContainText('I build OpenAthlete on my own');
+  await expect(dialog).toContainText('I build MetaRunners on my own');
   await expect(dialog).toContainText('help it stay independent in 2001');
   // The yearly price; the one-time payment only once Stripe can take it
   await expect(dialog).toContainText('€50 for the year.');
@@ -54,7 +54,7 @@ test('the letter comes once to an account that knows the app, and leads to the o
   await expect.poll(letter).toBeNull();
 
   await dialog
-    .getByRole('button', { name: 'I support OpenAthlete for 2001' })
+    .getByRole('button', { name: 'I support MetaRunners for 2001' })
     .click();
   await expect(page).toHaveURL(/tab=subscription&source=support_letter/);
   await expect(dialog).toHaveCount(0);

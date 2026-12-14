@@ -45,6 +45,8 @@ pnpm shared build                            # after any change in libs/shared
 pnpm database exec prisma migrate dev --create-only --name <change>   # new migration
 ```
 
+On memory-constrained Windows machines, use the Node version in `.nvmrc` and run `VERIFY_WORKERS=1 NODE_OPTIONS=--max-old-space-size=4096 bash scripts/verify.sh --build` from Git Bash. This runs lint, types and test workspaces sequentially and limits Jest/Vitest workers without skipping checks. Run Docker image builds separately from this command. Playwright also supports `pnpm --dir e2e exec playwright test --workers=1`; install Chromium first with `pnpm --dir e2e exec playwright install chromium`.
+
 ## Definition of done
 
 Run `scripts/verify.sh` for every change, then add the targeted checks:

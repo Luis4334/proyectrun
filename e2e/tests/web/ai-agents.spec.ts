@@ -93,7 +93,7 @@ test('an agent asking for access is approved on the consent page', async ({
   await expect(page).toHaveURL(/\/oauth\/authorize\?/);
   const consent = page.locator('[data-oauth-consent]');
   await expect(consent).toContainText(
-    'Coach Bot wants to access your OpenAthlete account',
+    'Coach Bot wants to access your MetaRunners account',
   );
   await expect(consent).toContainText('coach-bot.example');
   await expect(consent.locator('[data-oauth-permissions] li')).toHaveCount(2);

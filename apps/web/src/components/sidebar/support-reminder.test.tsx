@@ -51,7 +51,7 @@ vi.mock('../supporter/supporter-goal', () => ({ SupporterGauge: () => null }));
 vi.mock('@/paraglide/messages', () => ({
   m: {
     support_reminder_supporter_text: () =>
-      'OpenAthlete lives on its Supporters',
+      'MetaRunners lives on its Supporters',
     supporter_cta: () => 'Become a Supporter',
     support_reminder_later: () => 'Later',
     support_reminder_dismiss: () => 'Dismiss',

@@ -21,7 +21,7 @@ describe('renewal notice email', () => {
       organisation: { clubName: 'Lakeside', athletes: 1000, monthly: true },
     });
     expect(email.text).toContain(
-      'Your Organisation (Lakeside, up to 1,000 athletes) subscription to OpenAthlete reaches the end of its 12-month commitment on 28 March 2028. It then renews for another 12-month commitment, at 290 € excl. VAT a month.',
+      'Your Organisation (Lakeside, up to 1,000 athletes) subscription to MetaRunners reaches the end of its 12-month commitment on 28 March 2028. It then renews for another 12-month commitment, at 290 € excl. VAT a month.',
     );
     expect(email.text).toContain('290 € excl. VAT a month for 12 months');
     expect(email.text).toContain('end of the current commitment');

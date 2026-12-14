@@ -59,7 +59,7 @@ describe('AI credential headers', () => {
       aiCredentialHeadersSchema.safeParse({ 'x-title': 'a\r\nb: c' }).success,
     ).toBe(false);
     expect(
-      aiCredentialHeadersSchema.safeParse({ 'x-title': 'OpenAthlete 1.0' })
+      aiCredentialHeadersSchema.safeParse({ 'x-title': 'MetaRunners 1.0' })
         .success,
     ).toBe(true);
   });

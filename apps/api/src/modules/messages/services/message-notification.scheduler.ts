@@ -147,7 +147,7 @@ export class MessageNotificationScheduler {
             const senderFirstName = message.sender.firstName || '';
             const senderLastName = message.sender.lastName || '';
             const senderName =
-              `${senderFirstName} ${senderLastName}`.trim() || 'OpenAthlete';
+              `${senderFirstName} ${senderLastName}`.trim() || 'MetaRunners';
 
             // An email cannot show the images: a camera stands for each
             const content = withImagesAsLabel(message.content || '', '📷');

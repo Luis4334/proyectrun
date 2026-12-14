@@ -434,7 +434,7 @@ export class EventController {
   @ApiOperation({
     summary: 'Find a race added from another site',
     description:
-      'The athlete\'s race with this source and external id, so an "Add to OpenAthlete" link opens it instead of adding it twice. Without athleteId, the user\'s own calendar.',
+      'The athlete\'s race with this source and external id, so an "Add to MetaRunners" link opens it instead of adding it twice. Without athleteId, the user\'s own calendar.',
   })
   @ApiQuery({
     name: 'source',

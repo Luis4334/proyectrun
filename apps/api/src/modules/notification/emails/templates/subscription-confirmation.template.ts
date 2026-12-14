@@ -8,12 +8,12 @@ import { renderEmail } from '../core/layout';
 
 const translations = {
   ES: {
-    title: 'Gracias por apoyar OpenAthlete',
+    title: 'Gracias por apoyar MetaRunners',
     preview: 'Ya eres Supporter',
     greeting: (name?: string) =>
       name
-        ? `Hola, ${name}. Gracias por apoyar OpenAthlete.`
-        : 'Gracias por apoyar OpenAthlete.',
+        ? `Hola, ${name}. Gracias por apoyar MetaRunners.`
+        : 'Gracias por apoyar MetaRunners.',
     perks:
       'Como Supporter, tienes la IA incluida cada semana, en un uso razonable, sin necesidad de clave propia, y todas las ventajas Supporter.',
     coach: {
@@ -59,12 +59,12 @@ const translations = {
       'Si tienes preguntas, responde a este correo y te contestaremos pronto.',
   },
   FR: {
-    title: 'Merci de soutenir OpenAthlete',
+    title: 'Merci de soutenir MetaRunners',
     preview: 'Vous êtes Supporter',
     greeting: (name?: string) =>
       name
-        ? `Bonjour ${name}, merci de soutenir OpenAthlete.`
-        : 'Merci de soutenir OpenAthlete.',
+        ? `Bonjour ${name}, merci de soutenir MetaRunners.`
+        : 'Merci de soutenir MetaRunners.',
     perks:
       "En tant que Supporter, l'IA est incluse chaque semaine, dans un usage raisonnable, sans clé à fournir, avec tous les avantages Supporter.",
     coach: {
@@ -110,12 +110,12 @@ const translations = {
       'Une question ? Répondez simplement à cet email et nous vous répondrons rapidement.',
   },
   EN: {
-    title: 'Thank you for supporting OpenAthlete',
+    title: 'Thank you for supporting MetaRunners',
     preview: 'You are now a Supporter',
     greeting: (name?: string) =>
       name
-        ? `Hi ${name}, thank you for supporting OpenAthlete.`
-        : 'Thank you for supporting OpenAthlete.',
+        ? `Hi ${name}, thank you for supporting MetaRunners.`
+        : 'Thank you for supporting MetaRunners.',
     perks:
       'As a Supporter, AI is included every week, for reasonable use, without a key of your own, along with every Supporter perk.',
     coach: {
@@ -161,12 +161,12 @@ const translations = {
       'Questions? Reply to this email and we will get back to you shortly.',
   },
   IT: {
-    title: 'Grazie per sostenere OpenAthlete',
+    title: 'Grazie per sostenere MetaRunners',
     preview: 'Ora sei Supporter',
     greeting: (name?: string) =>
       name
-        ? `Ciao ${name}, grazie per sostenere OpenAthlete.`
-        : 'Grazie per sostenere OpenAthlete.',
+        ? `Ciao ${name}, grazie per sostenere MetaRunners.`
+        : 'Grazie per sostenere MetaRunners.',
     perks:
       'Come Supporter, l’IA è inclusa ogni settimana, per un uso ragionevole, senza una tua chiave, con tutti i vantaggi Supporter.',
     coach: {
@@ -212,12 +212,12 @@ const translations = {
       'Hai domande? Rispondi a questa email e ti risponderemo il prima possibile.',
   },
   PT_BR: {
-    title: 'Agradecemos por apoiar o OpenAthlete',
+    title: 'Agradecemos por apoiar o MetaRunners',
     preview: 'Agora você é Supporter',
     greeting: (name?: string) =>
       name
-        ? `Olá, ${name}. Agradecemos por apoiar o OpenAthlete.`
-        : 'Agradecemos por apoiar o OpenAthlete.',
+        ? `Olá, ${name}. Agradecemos por apoiar o MetaRunners.`
+        : 'Agradecemos por apoiar o MetaRunners.',
     perks:
       'Como Supporter, a IA está incluída toda semana, para um uso razoável, sem precisar de uma chave própria, com todas as vantagens Supporter.',
     coach: {
@@ -263,12 +263,12 @@ const translations = {
       'Tem dúvidas? Responda a este e-mail e entraremos em contato em breve.',
   },
   DE: {
-    title: 'Danke, dass du OpenAthlete unterstützt',
+    title: 'Danke, dass du MetaRunners unterstützt',
     preview: 'Du bist jetzt Supporter',
     greeting: (name?: string) =>
       name
-        ? `Hallo ${name}, danke, dass du OpenAthlete unterstützt.`
-        : 'Danke, dass du OpenAthlete unterstützt.',
+        ? `Hallo ${name}, danke, dass du MetaRunners unterstützt.`
+        : 'Danke, dass du MetaRunners unterstützt.',
     perks:
       'Als Supporter ist KI jede Woche im Rahmen einer angemessenen Nutzung inklusive, ganz ohne eigenen Schlüssel, dazu alle Supporter-Vorteile.',
     coach: {
@@ -314,12 +314,12 @@ const translations = {
       'Fragen? Antworte auf diese E-Mail, wir melden uns schnell bei dir.',
   },
   PL: {
-    title: 'Dziękujemy, że wspierasz OpenAthlete',
+    title: 'Dziękujemy, że wspierasz MetaRunners',
     preview: 'Jesteś teraz Supporterem',
     greeting: (name?: string) =>
       name
-        ? `Cześć ${name}, dziękujemy, że wspierasz OpenAthlete.`
-        : 'Dziękujemy, że wspierasz OpenAthlete.',
+        ? `Cześć ${name}, dziękujemy, że wspierasz MetaRunners.`
+        : 'Dziękujemy, że wspierasz MetaRunners.',
     perks:
       'Jako Supporter masz AI wliczone co tydzień, w rozsądnym zakresie, bez własnego klucza, oraz wszystkie korzyści Supportera.',
     coach: {
@@ -365,12 +365,12 @@ const translations = {
       'Masz pytania? Odpowiedz na tego e-maila, a szybko się odezwiemy.',
   },
   NL: {
-    title: 'Bedankt dat je OpenAthlete steunt',
+    title: 'Bedankt dat je MetaRunners steunt',
     preview: 'Je bent nu Supporter',
     greeting: (name?: string) =>
       name
-        ? `Hoi ${name}, bedankt dat je OpenAthlete steunt.`
-        : 'Bedankt dat je OpenAthlete steunt.',
+        ? `Hoi ${name}, bedankt dat je MetaRunners steunt.`
+        : 'Bedankt dat je MetaRunners steunt.',
     perks:
       'Als Supporter is AI elke week inbegrepen, bij redelijk gebruik, zonder eigen sleutel, met alle Supporter-voordelen.',
     coach: {

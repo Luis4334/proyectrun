@@ -257,7 +257,7 @@ test('an athlete who opens a club link signed out joins once signed in', async (
 
   await page.goto(`/club-join/${athleteToken}`);
   await expect(
-    page.getByRole('heading', { name: 'Join Swim Club on OpenAthlete' }),
+    page.getByRole('heading', { name: 'Join Swim Club on MetaRunners' }),
   ).toBeVisible();
   // Before anything is shared, the athlete sees who will see their training
   await expect(page.getByText('Olga A.')).toBeVisible();

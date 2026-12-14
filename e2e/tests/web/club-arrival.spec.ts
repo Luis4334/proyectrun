@@ -67,7 +67,7 @@ test('athletes arrive by code in the chosen group, and a list is invited by emai
   await athletePage.getByRole('button', { name: 'Continue' }).click();
   await expect(
     athletePage.getByRole('heading', {
-      name: 'Join Road Club on OpenAthlete',
+      name: 'Join Road Club on MetaRunners',
     }),
   ).toBeVisible();
   await athletePage.getByRole('button', { name: 'Join Road Club' }).click();

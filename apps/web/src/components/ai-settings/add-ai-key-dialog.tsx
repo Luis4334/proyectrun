@@ -271,7 +271,7 @@ export function AddAiKeyDialog({ open, onOpenChange, providers }: Props) {
                 id="ai-key-headers"
                 value={headersText}
                 onChange={(event) => setHeadersText(event.target.value)}
-                placeholder="X-Title: OpenAthlete"
+                placeholder="X-Title: MetaRunners"
                 aria-label={m.ai_key_headers()}
                 rows={3}
                 spellCheck={false}

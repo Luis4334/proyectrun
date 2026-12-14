@@ -7,11 +7,11 @@ import { renderEmail } from '../core/layout';
 
 const translations = {
   ES: {
-    title: 'Invitación para unirte a OpenAthlete',
+    title: 'Invitación para unirte a MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} te invita a unirte a OpenAthlete`,
+      `${athleteName} te invita a unirte a MetaRunners`,
     description: (athleteName: string) =>
-      `${athleteName} te invita a unirte a OpenAthlete como entrenador. Pulsa el botón para crear tu cuenta y empezar a hacer el seguimiento de los entrenamientos.`,
+      `${athleteName} te invita a unirte a MetaRunners como entrenador. Pulsa el botón para crear tu cuenta y empezar a hacer el seguimiento de los entrenamientos.`,
     buttonLabel: 'Crear mi cuenta',
     linkNote: (url: string) =>
       `Si el botón no funciona, copia y pega este enlace en tu navegador: ${url}`,
@@ -19,11 +19,11 @@ const translations = {
       'Esta invitación es válida durante 7 días. Si no te interesa, puedes ignorar este correo.',
   },
   FR: {
-    title: 'Invitation à rejoindre OpenAthlete',
+    title: 'Invitation à rejoindre MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} vous invite à rejoindre OpenAthlete en tant que coach`,
+      `${athleteName} vous invite à rejoindre MetaRunners en tant que coach`,
     description: (athleteName: string) =>
-      `${athleteName} vous invite à rejoindre OpenAthlete en tant que coach. Cliquez sur le bouton ci-dessous pour créer votre compte et commencer à suivre vos athlètes.`,
+      `${athleteName} vous invite à rejoindre MetaRunners en tant que coach. Cliquez sur le bouton ci-dessous pour créer votre compte et commencer à suivre vos athlètes.`,
     buttonLabel: 'Créer mon compte',
     linkNote: (url: string) =>
       `Si le bouton ne fonctionne pas, copiez-collez ce lien dans votre navigateur : ${url}`,
@@ -31,11 +31,11 @@ const translations = {
       "Cette invitation est valable pendant 7 jours. Si vous n'êtes pas intéressé, vous pouvez ignorer cet email.",
   },
   EN: {
-    title: 'Invitation to join OpenAthlete',
+    title: 'Invitation to join MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} invites you to join OpenAthlete as a coach`,
+      `${athleteName} invites you to join MetaRunners as a coach`,
     description: (athleteName: string) =>
-      `${athleteName} invites you to join OpenAthlete as a coach. Click the button below to create your account and start tracking your athletes.`,
+      `${athleteName} invites you to join MetaRunners as a coach. Click the button below to create your account and start tracking your athletes.`,
     buttonLabel: 'Create my account',
     linkNote: (url: string) =>
       `If the button doesn't work, copy and paste this link into your browser: ${url}`,
@@ -43,11 +43,11 @@ const translations = {
       'This invitation is valid for 7 days. If you are not interested, you can ignore this email.',
   },
   IT: {
-    title: 'Invito a unirsi a OpenAthlete',
+    title: 'Invito a unirsi a MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} ti invita a unirti a OpenAthlete come coach`,
+      `${athleteName} ti invita a unirti a MetaRunners come coach`,
     description: (athleteName: string) =>
-      `${athleteName} ti invita a unirti a OpenAthlete come coach. Clicca sul pulsante qui sotto per creare il tuo account e iniziare a seguire i tuoi atleti.`,
+      `${athleteName} ti invita a unirti a MetaRunners come coach. Clicca sul pulsante qui sotto per creare il tuo account e iniziare a seguire i tuoi atleti.`,
     buttonLabel: 'Crea il mio account',
     linkNote: (url: string) =>
       `Se il pulsante non funziona, copia e incolla questo link nel tuo browser: ${url}`,
@@ -55,11 +55,11 @@ const translations = {
       'Questo invito è valido per 7 giorni. Se non sei interessato, puoi ignorare questa email.',
   },
   PT_BR: {
-    title: 'Convite para entrar no OpenAthlete',
+    title: 'Convite para entrar no MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} convida você a entrar no OpenAthlete como treinador`,
+      `${athleteName} convida você a entrar no MetaRunners como treinador`,
     description: (athleteName: string) =>
-      `${athleteName} convida você a entrar no OpenAthlete como treinador. Clique no botão abaixo para criar sua conta e começar a acompanhar seus atletas.`,
+      `${athleteName} convida você a entrar no MetaRunners como treinador. Clique no botão abaixo para criar sua conta e começar a acompanhar seus atletas.`,
     buttonLabel: 'Criar minha conta',
     linkNote: (url: string) =>
       `Se o botão não funcionar, copie e cole este link no seu navegador: ${url}`,
@@ -67,11 +67,11 @@ const translations = {
       'Este convite é válido por 7 dias. Se não tiver interesse, você pode ignorar este e-mail.',
   },
   DE: {
-    title: 'Einladung zu OpenAthlete',
+    title: 'Einladung zu MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} lädt dich als Coach zu OpenAthlete ein`,
+      `${athleteName} lädt dich als Coach zu MetaRunners ein`,
     description: (athleteName: string) =>
-      `${athleteName} lädt dich als Coach zu OpenAthlete ein. Klicke auf den Button unten, um dein Konto zu erstellen und deine Athleten zu betreuen.`,
+      `${athleteName} lädt dich als Coach zu MetaRunners ein. Klicke auf den Button unten, um dein Konto zu erstellen und deine Athleten zu betreuen.`,
     buttonLabel: 'Konto erstellen',
     linkNote: (url: string) =>
       `Falls der Button nicht funktioniert, kopiere diesen Link in deinen Browser: ${url}`,
@@ -79,11 +79,11 @@ const translations = {
       'Diese Einladung ist 7 Tage gültig. Wenn du kein Interesse hast, kannst du diese E-Mail ignorieren.',
   },
   PL: {
-    title: 'Zaproszenie do OpenAthlete',
+    title: 'Zaproszenie do MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} zaprasza Cię do OpenAthlete jako trenera`,
+      `${athleteName} zaprasza Cię do MetaRunners jako trenera`,
     description: (athleteName: string) =>
-      `${athleteName} zaprasza Cię do OpenAthlete jako trenera. Kliknij przycisk poniżej, aby założyć konto i zacząć prowadzić swoich zawodników.`,
+      `${athleteName} zaprasza Cię do MetaRunners jako trenera. Kliknij przycisk poniżej, aby założyć konto i zacząć prowadzić swoich zawodników.`,
     buttonLabel: 'Załóż konto',
     linkNote: (url: string) =>
       `Jeśli przycisk nie działa, skopiuj ten link i wklej go w przeglądarce: ${url}`,
@@ -91,11 +91,11 @@ const translations = {
       'To zaproszenie jest ważne przez 7 dni. Jeśli Cię nie interesuje, możesz zignorować tę wiadomość.',
   },
   NL: {
-    title: 'Uitnodiging voor OpenAthlete',
+    title: 'Uitnodiging voor MetaRunners',
     preview: (athleteName: string) =>
-      `${athleteName} nodigt je uit voor OpenAthlete als coach`,
+      `${athleteName} nodigt je uit voor MetaRunners als coach`,
     description: (athleteName: string) =>
-      `${athleteName} nodigt je uit om als coach lid te worden van OpenAthlete. Klik op de knop hieronder om je account aan te maken en je atleten te begeleiden.`,
+      `${athleteName} nodigt je uit om als coach lid te worden van MetaRunners. Klik op de knop hieronder om je account aan te maken en je atleten te begeleiden.`,
     buttonLabel: 'Account aanmaken',
     linkNote: (url: string) =>
       `Werkt de knop niet? Kopieer deze link en plak hem in je browser: ${url}`,

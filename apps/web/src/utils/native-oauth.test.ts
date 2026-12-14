@@ -30,7 +30,7 @@ describe('nativeReturnUrl', () => {
         `?state=${NATIVE_OAUTH_STATE}&code=abc&scope=read,activity:read_all`,
       ),
     ).toBe(
-      `org.openathlete://auth/callback/STRAVA?state=${NATIVE_OAUTH_STATE}&code=abc&scope=read%2Cactivity%3Aread_all`,
+      `org.metarunners://auth/callback/STRAVA?state=${NATIVE_OAUTH_STATE}&code=abc&scope=read%2Cactivity%3Aread_all`,
     );
   });
 
@@ -59,13 +59,13 @@ describe('callbackPathFromAppUrl', () => {
   it('maps the app URL to the callback route', () => {
     expect(
       callbackPathFromAppUrl(
-        'org.openathlete://auth/callback/GARMIN?code=abc&state=openathlete-native',
+        'org.metarunners://auth/callback/GARMIN?code=abc&state=openathlete-native',
       ),
     ).toBe('/auth/callback/GARMIN?code=abc&state=openathlete-native');
   });
 
   it('ignores other URLs', () => {
-    expect(callbackPathFromAppUrl('org.openathlete://settings')).toBeNull();
+    expect(callbackPathFromAppUrl('org.metarunners://settings')).toBeNull();
     expect(
       callbackPathFromAppUrl(
         'https://app.openathlete.org/auth/callback/STRAVA',
@@ -73,7 +73,7 @@ describe('callbackPathFromAppUrl', () => {
     ).toBeNull();
     expect(callbackPathFromAppUrl('not a url')).toBeNull();
     expect(
-      callbackPathFromAppUrl('org.openathlete://auth/callback/STRAVA/extra'),
+      callbackPathFromAppUrl('org.metarunners://auth/callback/STRAVA/extra'),
     ).toBeNull();
   });
 });
@@ -81,17 +81,17 @@ describe('callbackPathFromAppUrl', () => {
 describe('ssoPathFromAppUrl', () => {
   it('opens the sign-in route with the fragment of the API', () => {
     expect(
-      ssoPathFromAppUrl('org.openathlete://auth/sso#code=abc&state=xyz'),
+      ssoPathFromAppUrl('org.metarunners://auth/sso#code=abc&state=xyz'),
     ).toBe('/auth/sso#code=abc&state=xyz');
   });
 
   it('ignores other schemes and paths', () => {
     expect(ssoPathFromAppUrl('https://auth/sso#code=abc')).toBeNull();
-    expect(ssoPathFromAppUrl('org.openathlete://auth/other#code=abc')).toBe(
+    expect(ssoPathFromAppUrl('org.metarunners://auth/other#code=abc')).toBe(
       null,
     );
     expect(
-      ssoPathFromAppUrl('org.openathlete://auth/callback/STRAVA?code=abc'),
+      ssoPathFromAppUrl('org.metarunners://auth/callback/STRAVA?code=abc'),
     ).toBeNull();
     expect(ssoPathFromAppUrl('not a url')).toBeNull();
   });

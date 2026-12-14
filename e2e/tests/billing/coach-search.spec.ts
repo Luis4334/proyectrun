@@ -24,7 +24,7 @@ test('an athlete without a coach asks for one, then updates the request', async 
   const dialog = page.getByRole('dialog');
   // The athlete knows who reads the answers, and that they will be contacted
   await expect(dialog).toContainText(
-    'your email address go to the OpenAthlete team',
+    'your email address go to the MetaRunners team',
   );
 
   const choose = async (field: string, option: string) => {

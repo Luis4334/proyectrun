@@ -725,7 +725,7 @@ export class LifecycleEmailScheduler {
 
   /** The person who signs, then the instance's sender name */
   private senderName(signature: string) {
-    const instance = this.config.get('EMAIL_FROM_NAME') || 'OpenAthlete';
+    const instance = this.config.get('EMAIL_FROM_NAME') || 'MetaRunners';
     return instance.includes(signature)
       ? instance
       : `${signature} · ${instance}`;

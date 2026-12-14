@@ -13,7 +13,7 @@ import { Browser } from '@capacitor/browser';
 export const NATIVE_OAUTH_STATE = 'openathlete-native';
 
 /** Registered in Info.plist and AndroidManifest.xml */
-export const APP_URL_SCHEME = 'org.openathlete';
+export const APP_URL_SCHEME = 'org.metarunners';
 
 /** Asks the provider to bring the state back on the redirect. */
 export function withNativeOAuthState(uri: string): string {

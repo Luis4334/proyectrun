@@ -124,7 +124,7 @@ describe('describeFeedEvent', () => {
         '  - Hill · 400 m · 3:42 - 3:20 min/km · Tall',
         '  - Recovery · 1 min 30',
         '',
-        `Open in OpenAthlete: ${context.url}`,
+        `Open in MetaRunners: ${context.url}`,
       ].join('\n'),
     );
     expect(categories).toEqual(['Session', 'Running']);
@@ -183,7 +183,7 @@ describe('describeFeedEvent', () => {
 
     expect(description).toContain('90% - 100% FTP CYCLING');
     expect(description).not.toContain(' W');
-    expect(description).not.toContain('OpenAthlete');
+    expect(description).not.toContain('MetaRunners');
   });
 
   it('shows the priority of a race, in the language of the athlete', () => {

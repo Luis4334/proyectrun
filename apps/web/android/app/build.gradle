@@ -12,10 +12,10 @@ def appVersionCode = (project.findProperty('versionCode') ?: '1').toInteger()
 def uploadKeystore = System.getenv('ANDROID_KEYSTORE_PATH')
 
 android {
-    namespace = "org.openathlete"
+    namespace = "org.metarunners"
     compileSdk = rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "org.openathlete"
+        applicationId "org.metarunners"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         versionCode appVersionCode

@@ -119,7 +119,7 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× la distance d’un marathon 🤯`,
       pool: (n) => `🏊 ${n} longueurs de bassin olympique`,
       pizza: (n) => `🍕 ≈ ${n} parts de pizza brûlées`,
-      footer: '⚡ Analyse par OpenAthlete · openathlete.org',
+      footer: '⚡ Analyse par MetaRunners · openathlete.org',
     },
     [Language.EN]: {
       locale: 'en-GB',
@@ -178,7 +178,7 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× a marathon distance 🤯`,
       pool: (n) => `🏊 ${n} lengths of an Olympic pool`,
       pizza: (n) => `🍕 ≈ ${n} slices of pizza burned`,
-      footer: '⚡ Analysis by OpenAthlete · openathlete.org',
+      footer: '⚡ Analysis by MetaRunners · openathlete.org',
     },
     [Language.IT]: {
       locale: 'it-IT',
@@ -245,7 +245,7 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× la distanza di una maratona 🤯`,
       pool: (n) => `🏊 ${n} vasche da piscina olimpionica`,
       pizza: (n) => `🍕 ≈ ${n} fette di pizza bruciate`,
-      footer: '⚡ Analisi di OpenAthlete · openathlete.org',
+      footer: '⚡ Analisi di MetaRunners · openathlete.org',
     },
     [Language.ES]: {
       locale: 'es-ES',
@@ -305,7 +305,7 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× la distancia de un maratón 🤯`,
       pool: (n) => `🏊 ${n} largos de piscina olímpica`,
       pizza: (n) => `🍕 ≈ ${n} porciones de pizza quemadas`,
-      footer: '⚡ Análisis de OpenAthlete · openathlete.org',
+      footer: '⚡ Análisis de MetaRunners · openathlete.org',
     },
     [Language.PT_BR]: {
       locale: 'pt-BR',
@@ -365,7 +365,7 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× a distância de uma maratona 🤯`,
       pool: (n) => `🏊 ${n} piscinas olímpicas`,
       pizza: (n) => `🍕 ≈ ${n} fatias de pizza queimadas`,
-      footer: '⚡ Análise do OpenAthlete · openathlete.org',
+      footer: '⚡ Análise do MetaRunners · openathlete.org',
     },
     [Language.DE]: {
       locale: 'de-DE',
@@ -434,7 +434,7 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× die Marathondistanz 🤯`,
       pool: (n) => `🏊 ${n} Bahnen im olympischen Becken`,
       pizza: (n) => `🍕 ≈ ${n} Stück Pizza verbrannt`,
-      footer: '⚡ Analyse von OpenAthlete · openathlete.org',
+      footer: '⚡ Analyse von MetaRunners · openathlete.org',
     },
     [Language.PL]: {
       locale: 'pl-PL',
@@ -500,7 +500,7 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× dystans maratonu 🤯`,
       pool: (n) => `🏊 Długości basenu olimpijskiego: ${n}`,
       pizza: (n) => `🍕 Spalone: ≈ ${n}× kawałek pizzy`,
-      footer: '⚡ Analiza od OpenAthlete · openathlete.org',
+      footer: '⚡ Analiza od MetaRunners · openathlete.org',
     },
     [Language.NL]: {
       locale: 'nl-NL',
@@ -570,6 +570,6 @@ export const descriptionTranslations: Record<Language, DescriptionTranslation> =
       marathonTimes: (n) => `🏃 ${n}× de marathonafstand 🤯`,
       pool: (n) => `🏊 ${n} banen in een olympisch bad`,
       pizza: (n) => `🍕 ≈ ${n} pizzapunten verbrand`,
-      footer: '⚡ Analyse door OpenAthlete · openathlete.org',
+      footer: '⚡ Analyse door MetaRunners · openathlete.org',
     },
   };

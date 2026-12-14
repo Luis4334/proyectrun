@@ -49,7 +49,7 @@ const DAY = 24 * 60 * 60 * 1000;
 const TERMS_OF_SALE_SINCE = new Date(`${TERMS_OF_SALE_VERSION}T00:00:00Z`);
 
 const PLAN_NAMES: Record<SubscriptionPlan, string> = {
-  [SubscriptionPlan.FREE]: 'OpenAthlete',
+  [SubscriptionPlan.FREE]: 'MetaRunners',
   [SubscriptionPlan.SUPPORTER]: 'Supporter',
   [SubscriptionPlan.COACH]: 'Coach',
   [SubscriptionPlan.COACH_PRO]: 'Coach Pro',
@@ -406,7 +406,7 @@ export class CustomerNoticeScheduler {
     if (!claim) return false;
 
     try {
-      const instance = this.config.get('EMAIL_FROM_NAME') || 'OpenAthlete';
+      const instance = this.config.get('EMAIL_FROM_NAME') || 'MetaRunners';
       // A notice owed to a customer goes out even on an instance whose
       // owner signs no email in person
       const signature = this.config.get('EMAIL_SIGNATURE') || instance;

@@ -42,7 +42,7 @@ export class ActivityDescriptionController {
   @ApiOperation({
     summary: 'Preview the Strava activity description',
     description:
-      "Renders the analysis OpenAthlete writes into new Strava activities' descriptions, from the athlete's latest activity that gives enough to say. Nothing is sent to Strava.",
+      "Renders the analysis MetaRunners writes into new Strava activities' descriptions, from the athlete's latest activity that gives enough to say. Nothing is sent to Strava.",
   })
   @ApiResponse({
     status: 200,

@@ -151,7 +151,7 @@ describe('FIT file', () => {
 
   it('is a valid activity the official decoder reads', async () => {
     const messages = decode(
-      await encodeRideFit(record, { productName: 'OpenAthlete World' }),
+      await encodeRideFit(record, { productName: 'MetaRunners World' }),
     );
     expect(messages.fileIdMesgs[0].type).toBe('activity');
     expect(messages.sessionMesgs).toHaveLength(1);
@@ -160,7 +160,7 @@ describe('FIT file', () => {
 
   it('files a virtual ride with its totals', async () => {
     const { sessionMesgs } = decode(
-      await encodeRideFit(record, { productName: 'OpenAthlete World' }),
+      await encodeRideFit(record, { productName: 'MetaRunners World' }),
     );
     const session = sessionMesgs[0];
     expect(session.sport).toBe('cycling');
@@ -177,7 +177,7 @@ describe('FIT file', () => {
 
   it('gives every record the same channels, heart rate gaps filled', async () => {
     const { recordMesgs, lapMesgs } = decode(
-      await encodeRideFit(record, { productName: 'OpenAthlete World' }),
+      await encodeRideFit(record, { productName: 'MetaRunners World' }),
     );
     expect(recordMesgs).toHaveLength(300);
     for (const field of ['power', 'heartRate', 'cadence', 'distance', 'speed'])
@@ -188,7 +188,7 @@ describe('FIT file', () => {
 
   it('draws the ride on the map, at its true distances', async () => {
     const { recordMesgs } = decode(
-      await encodeRideFit(record, { productName: 'OpenAthlete World' }),
+      await encodeRideFit(record, { productName: 'MetaRunners World' }),
     );
     const degrees = (semicircles: unknown) =>
       ((semicircles as number) * 180) / 2 ** 31;
@@ -211,7 +211,7 @@ describe('FIT file', () => {
   it('leaves out a channel no sensor gave', async () => {
     const noHr = ride(60, () => ({ powerW: 200, heartRateBpm: null }));
     const { recordMesgs, sessionMesgs } = decode(
-      await encodeRideFit(noHr, { productName: 'OpenAthlete World' }),
+      await encodeRideFit(noHr, { productName: 'MetaRunners World' }),
     );
     expect(recordMesgs[0].heartRate).toBeUndefined();
     expect(sessionMesgs[0].avgHeartRate).toBeUndefined();

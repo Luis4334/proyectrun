@@ -29,7 +29,7 @@
   --card-foreground: var(--foreground);
   --popover: oklch(1 0 0);
   --popover-foreground: var(--foreground);
-  --primary: #050c34;
+  --primary: #0d7a66;
   --primary-foreground: oklch(0.985 0 0);
   /* Neutrals lean towards the navy of the brand */
   --secondary: #f2f3f8;
@@ -75,19 +75,19 @@
   --sidebar-border: #e7e9f1;
   --sidebar-ring: #a4abc4;
 
-  --oa-bg: #050c34; /* Deep navy */
-  --oa-fg: #eaf0ff; /* Soft near-white */
-  --oa-muted: #9aa4d6; /* Muted slate */
-  --oa-accent: #00d3a7; /* Teal accent */
-  --oa-accent-2: #7c4dff; /* Secondary purple */
-  --oa-warning: #ffb020; /* Warning / highlight */
+  --oa-bg: #0e1526; /* Deep night navy */
+  --oa-fg: #fff4e6; /* Warm near-white */
+  --oa-muted: #b0a89e; /* Muted warm slate */
+  --oa-accent: #77c5b9; /* MetaRunners turquoise */
+  --oa-accent-2: #a3e635; /* Volt lime */
+  --oa-warning: #ffd43b; /* Warning / highlight */
   --oa-radius-card: 1.25rem; /* ~20px (2xl) */
 
   /* Brand accent stack (logo shadows) */
-  --oa-brand-1: #6ec1fc; /* 90% */
-  --oa-brand-2: #d078f7; /* 80% */
-  --oa-brand-3: #ff8c5c; /* 70% */
-  --oa-brand-4: #4cffa9; /* 60% */
+  --oa-brand-1: #ffd43b; /* 90% */
+  --oa-brand-2: #77c5b9; /* 80% */
+  --oa-brand-3: #422a75; /* 70% */
+  --oa-brand-4: #a3e635; /* 60% */
   --oa-brand-1a: color-mix(in oklab, var(--oa-brand-1) 90%, transparent);
   --oa-brand-2a: color-mix(in oklab, var(--oa-brand-2) 80%, transparent);
   --oa-brand-3a: color-mix(in oklab, var(--oa-brand-3) 70%, transparent);
@@ -101,8 +101,8 @@
   --card-foreground: oklch(0.95 0.01 265);
   --popover: oklch(0.23 0.01 265);
   --popover-foreground: oklch(0.95 0.01 265);
-  --primary: oklch(0.95 0.01 265);
-  --primary-foreground: oklch(0.2 0.01 265);
+  --primary: #77c5b9;
+  --primary-foreground: #1a1b1e;
   --secondary: oklch(0.3 0.01 265);
   --secondary-foreground: oklch(0.95 0.01 265);
   --muted: oklch(0.3 0.01 265);
@@ -138,24 +138,24 @@
   --event-questionnaire-border: oklch(0.4 0.06 290);
   --sidebar: oklch(0.18 0.01 265);
   --sidebar-foreground: oklch(0.95 0.01 265);
-  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary: #77c5b9;
   --sidebar-primary-foreground: oklch(0.95 0.01 265);
   --sidebar-accent: oklch(0.28 0.01 265);
   --sidebar-accent-foreground: oklch(0.95 0.01 265);
   --sidebar-border: oklch(0.28 0.01 265);
   --sidebar-ring: oklch(0.45 0.01 265);
 
-  --oa-bg: #050c34;
-  --oa-fg: #eaf0ff;
-  --oa-muted: #9aa4d6;
-  --oa-accent: #00d3a7;
-  --oa-accent-2: #7c4dff;
-  --oa-warning: #ffb020;
+  --oa-bg: #0e1526;
+  --oa-fg: #fff4e6;
+  --oa-muted: #b0a89e;
+  --oa-accent: #77c5b9;
+  --oa-accent-2: #a3e635;
+  --oa-warning: #ffd43b;
   --oa-radius-card: 1.25rem;
-  --oa-brand-1: #6ec1fc;
-  --oa-brand-2: #d078f7;
-  --oa-brand-3: #ff8c5c;
-  --oa-brand-4: #4cffa9;
+  --oa-brand-1: #ffd43b;
+  --oa-brand-2: #77c5b9;
+  --oa-brand-3: #422a75;
+  --oa-brand-4: #a3e635;
   --oa-brand-1a: color-mix(in oklab, var(--oa-brand-1) 90%, transparent);
   --oa-brand-2a: color-mix(in oklab, var(--oa-brand-2) 80%, transparent);
   --oa-brand-3a: color-mix(in oklab, var(--oa-brand-3) 70%, transparent);
@@ -164,7 +164,7 @@
 
 /* The swatches of the accent picker, each in its own colour */
 [data-accent-choice='default'] {
-  background-color: #050c34;
+  background-color: #0d7a66;
   --primary-foreground: oklch(0.985 0 0);
 }
 [data-accent-choice='ocean'] {
@@ -188,7 +188,7 @@
   --primary-foreground: oklch(0.985 0 0);
 }
 .dark [data-accent-choice='default'] {
-  background-color: oklch(0.95 0.01 265);
+  background-color: #77c5b9;
   --primary-foreground: oklch(0.2 0.01 265);
 }
 .dark [data-accent-choice='ocean'] {

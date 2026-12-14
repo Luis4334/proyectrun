@@ -1,4 +1,4 @@
-import logoWhiteSrc from '@/assets/logos/logo_white.svg';
+import logoWhiteSrc from '@/assets/logos/metarunners-white.png';
 
 import { Recap, mixLabel } from './recap';
 
@@ -79,7 +79,7 @@ export async function renderShareImage(
   g.textBaseline = 'middle';
   g.fillStyle = colors.foreground;
   g.font = `600 44px ${SANS}`;
-  g.fillText('OpenAthlete', MARGIN + 172, 168);
+  g.fillText('MetaRunners', MARGIN + 172, 168);
   g.fillStyle = colors.muted;
   g.font = `500 32px ${MONO}`;
   g.textAlign = 'right';

@@ -7,7 +7,7 @@ import { z } from 'zod';
  */
 export const serverInstructions = (
   healthFree: boolean,
-) => `OpenAthlete holds an endurance athlete's training: planned sessions, activities synced from their devices, metrics, training zones and training load. Coaches reach the athletes they coach.
+) => `MetaRunners holds an endurance athlete's training: planned sessions, activities synced from their devices, metrics, training zones and training load. Coaches reach the athletes they coach.
 
 How to work:
 - Call get_athlete_context first. It gives today's date in the athlete's time zone, zones (with the ids workout targets use), metrics, form, coming races and periods.
@@ -77,7 +77,7 @@ export function registerPrompts(
       },
     },
     ({ goal, raceDate, hoursPerWeek, sessionsPerWeek, constraints }) =>
-      text(`Build my training plan in OpenAthlete.
+      text(`Build my training plan in MetaRunners.
 
 Goal: ${goal}${raceDate ? `\nRace date: ${raceDate}` : ''}${hoursPerWeek ? `\nTime available per week: ${hoursPerWeek}` : ''}${sessionsPerWeek ? `\nSessions per week: ${sessionsPerWeek}` : ''}${constraints ? `\nConstraints: ${constraints}` : ''}
 
@@ -112,7 +112,7 @@ ${apply} Answer in my language.`),
         },
       },
       ({ situation, from, until }) =>
-        text(`Adapt my training in OpenAthlete.
+        text(`Adapt my training in MetaRunners.
 
 Situation: ${situation}${from ? `\nSince: ${from}` : ''}${until ? `\nUntil: ${until}` : ''}
 
@@ -146,7 +146,7 @@ ${
       },
     },
     ({ weekOf }) =>
-      text(`Review my training week in OpenAthlete${weekOf ? ` (the week of ${weekOf})` : ' (last week, Monday to Sunday)'}.
+      text(`Review my training week in MetaRunners${weekOf ? ` (the week of ${weekOf})` : ' (last week, Monday to Sunday)'}.
 
 1. get_athlete_context, then get_calendar for that week and the next one.
 2. For each planned session: done, partly done or missed? For key sessions and races, read get_activity (laps, heart rate${healthFree ? '' : ', and my feedback answers'}).
@@ -171,7 +171,7 @@ ${canWrite ? 'Suggest the changes and ask before applying them.' : ''} Answer in
       },
     },
     ({ focus }) =>
-      text(`Review the athletes I coach in OpenAthlete${focus ? ` (${focus})` : ''}.
+      text(`Review the athletes I coach in MetaRunners${focus ? ` (${focus})` : ''}.
 
 1. get_athletes_overview: start with those who have alerts, low compliance, ${healthFree ? '' : 'unread messages, '}a form far below zero or no recent activity.
 2. For each of them: get_coach_notes for what I already know, get_calendar for last week and the next one, get_training_load${healthFree ? '' : ', get_messages for what they told me, and get_questionnaire_answers'}.

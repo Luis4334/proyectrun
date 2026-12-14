@@ -1,4 +1,4 @@
-import whiteLogoSrc from '@/assets/logos/logo_white.svg';
+import whiteMarkSrc from '@/assets/logos/metarunners-white-mark.png';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
@@ -64,10 +64,14 @@ export function ServerSelection({ onCancel }: Props) {
     <main className="flex min-h-svh items-center justify-center p-6">
       <div className="w-full max-w-md space-y-6">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-md bg-[var(--oa-bg)]">
-            <img src={whiteLogoSrc} alt="" className="h-7 w-7" />
+          <div className="flex h-10 w-auto items-center justify-center rounded-md bg-[var(--oa-bg)] px-2.5">
+            <img
+              src={whiteMarkSrc}
+              alt=""
+              className="h-6 w-auto object-contain"
+            />
           </div>
-          <span className="font-semibold">OpenAthlete</span>
+          <span className="font-semibold">MetaRunners</span>
         </div>
         <div className="space-y-2">
           <h1 className="text-2xl font-bold">{m.mobile_server_title()}</h1>

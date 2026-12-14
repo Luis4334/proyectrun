@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import config from '../capacitor.config';
 import packageJson from '../package.json';
+import { APP_URL_SCHEME } from './utils/native-oauth';
 
 // Capacitor's runtime and tooling, not plugins
 const NOT_PLUGINS = new Set([
@@ -12,6 +13,12 @@ const NOT_PLUGINS = new Set([
 ]);
 
 describe('capacitor.config', () => {
+  it('keeps the MetaRunners identity and native OAuth scheme aligned', () => {
+    expect(config.appName).toBe('MetaRunners by Coach Luis');
+    expect(config.appId).toBe('org.metarunners');
+    expect(APP_URL_SCHEME).toBe(config.appId);
+  });
+
   it('builds every plugin into the Android app, the purchase one included', () => {
     const plugins = Object.keys(packageJson.dependencies).filter(
       (name) =>

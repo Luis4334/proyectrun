@@ -462,7 +462,7 @@ export class StripeService implements OnApplicationBootstrap {
       }
     }
     const created = await this.stripe.billingPortal.configurations.create({
-      name: 'OpenAthlete club plans',
+      name: 'MetaRunners club plans',
       features: {
         invoice_history: { enabled: true },
         payment_method_update: { enabled: true },

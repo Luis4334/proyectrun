@@ -118,7 +118,7 @@ describe('readWorkoutFiles', () => {
   });
   it('leaves the notes and pictures of a zip out, without a review', () => {
     const bundle = readWorkoutFiles([
-      { path: 'export.zip/README_OpenAthlete.txt', bytes: Buffer.from('hi') },
+      { path: 'export.zip/README_MetaRunners.txt', bytes: Buffer.from('hi') },
       { path: 'export.zip/plan.pdf', bytes: Buffer.from('%PDF') },
       { path: 'export.zip/notes.xlsx', bytes: Buffer.from('?') },
     ]);

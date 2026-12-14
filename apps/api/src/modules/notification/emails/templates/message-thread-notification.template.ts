@@ -7,7 +7,7 @@ import { renderEmail } from '../core/layout';
 
 const translations = {
   ES: {
-    subject: 'Nuevos mensajes en tu bandeja de entrada de OpenAthlete',
+    subject: 'Nuevos mensajes en tu bandeja de entrada de MetaRunners',
     title: 'Nuevos mensajes en tu bandeja de entrada',
     preview: (count: number) =>
       count > 1
@@ -15,15 +15,15 @@ const translations = {
         : 'Nuevo mensaje en una conversación',
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `Has recibido nuevos mensajes en la conversación «${threadTitle}» de OpenAthlete.`
-        : 'Has recibido nuevos mensajes en una de tus conversaciones de OpenAthlete.',
+        ? `Has recibido nuevos mensajes en la conversación «${threadTitle}» de MetaRunners.`
+        : 'Has recibido nuevos mensajes en una de tus conversaciones de MetaRunners.',
     openInbox: 'Abrir bandeja de entrada',
     footerNote:
       'Hemos agrupado estos mensajes para evitar enviarte un correo por cada uno.',
     from: (senderName: string, time: string) => `De ${senderName} — ${time}`,
   },
   FR: {
-    subject: 'Nouveaux messages dans votre messagerie OpenAthlete',
+    subject: 'Nouveaux messages dans votre messagerie MetaRunners',
     title: 'Nouveaux messages dans votre messagerie',
     preview: (count: number) =>
       count > 1
@@ -31,15 +31,15 @@ const translations = {
         : 'Nouveau message dans une conversation',
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `Vous avez reçu de nouveaux messages dans la conversation « ${threadTitle} » sur OpenAthlete.`
-        : 'Vous avez reçu de nouveaux messages dans une de vos conversations sur OpenAthlete.',
+        ? `Vous avez reçu de nouveaux messages dans la conversation « ${threadTitle} » sur MetaRunners.`
+        : 'Vous avez reçu de nouveaux messages dans une de vos conversations sur MetaRunners.',
     openInbox: 'Ouvrir la messagerie',
     footerNote:
       'Ces messages ont été regroupés pour éviter de vous envoyer un email à chaque nouveau message.',
     from: (senderName: string, time: string) => `De ${senderName} — ${time}`,
   },
   EN: {
-    subject: 'New messages in your OpenAthlete inbox',
+    subject: 'New messages in your MetaRunners inbox',
     title: 'New messages in your inbox',
     preview: (count: number) =>
       count > 1
@@ -47,15 +47,15 @@ const translations = {
         : 'New message in a conversation',
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `You received new messages in the “${threadTitle}” conversation on OpenAthlete.`
-        : 'You received new messages in one of your conversations on OpenAthlete.',
+        ? `You received new messages in the “${threadTitle}” conversation on MetaRunners.`
+        : 'You received new messages in one of your conversations on MetaRunners.',
     openInbox: 'Open inbox',
     footerNote:
       'These messages were grouped so you do not receive an email for every single message.',
     from: (senderName: string, time: string) => `From ${senderName} — ${time}`,
   },
   IT: {
-    subject: 'Nuovi messaggi nella tua casella OpenAthlete',
+    subject: 'Nuovi messaggi nella tua casella MetaRunners',
     title: 'Nuovi messaggi nella tua casella',
     preview: (count: number) =>
       count > 1
@@ -63,15 +63,15 @@ const translations = {
         : 'Nuovo messaggio in una conversazione',
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `Hai ricevuto nuovi messaggi nella conversazione “${threadTitle}” su OpenAthlete.`
-        : 'Hai ricevuto nuovi messaggi in una delle tue conversazioni su OpenAthlete.',
+        ? `Hai ricevuto nuovi messaggi nella conversazione “${threadTitle}” su MetaRunners.`
+        : 'Hai ricevuto nuovi messaggi in una delle tue conversazioni su MetaRunners.',
     openInbox: 'Apri la casella',
     footerNote:
       'Questi messaggi sono stati raggruppati per evitare di inviarti una email per ogni singolo messaggio.',
     from: (senderName: string, time: string) => `Da ${senderName} — ${time}`,
   },
   PT_BR: {
-    subject: 'Novas mensagens na sua caixa de entrada do OpenAthlete',
+    subject: 'Novas mensagens na sua caixa de entrada do MetaRunners',
     title: 'Novas mensagens na sua caixa de entrada',
     preview: (count: number) =>
       count > 1
@@ -79,15 +79,15 @@ const translations = {
         : 'Nova mensagem em uma conversa',
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `Você recebeu novas mensagens na conversa “${threadTitle}” no OpenAthlete.`
-        : 'Você recebeu novas mensagens em uma das suas conversas no OpenAthlete.',
+        ? `Você recebeu novas mensagens na conversa “${threadTitle}” no MetaRunners.`
+        : 'Você recebeu novas mensagens em uma das suas conversas no MetaRunners.',
     openInbox: 'Abrir caixa de entrada',
     footerNote:
       'Estas mensagens foram agrupadas para evitar o envio de um e-mail para cada mensagem.',
     from: (senderName: string, time: string) => `De ${senderName} — ${time}`,
   },
   DE: {
-    subject: 'Neue Nachrichten in deinem OpenAthlete-Postfach',
+    subject: 'Neue Nachrichten in deinem MetaRunners-Postfach',
     title: 'Neue Nachrichten in deinem Postfach',
     preview: (count: number) =>
       count > 1
@@ -95,15 +95,15 @@ const translations = {
         : 'Neue Nachricht in einer Unterhaltung',
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `Du hast neue Nachrichten in der Unterhaltung „${threadTitle}“ auf OpenAthlete erhalten.`
-        : 'Du hast neue Nachrichten in einer deiner Unterhaltungen auf OpenAthlete erhalten.',
+        ? `Du hast neue Nachrichten in der Unterhaltung „${threadTitle}“ auf MetaRunners erhalten.`
+        : 'Du hast neue Nachrichten in einer deiner Unterhaltungen auf MetaRunners erhalten.',
     openInbox: 'Postfach öffnen',
     footerNote:
       'Diese Nachrichten wurden gebündelt, damit du nicht für jede einzelne Nachricht eine E-Mail bekommst.',
     from: (senderName: string, time: string) => `Von ${senderName} — ${time}`,
   },
   PL: {
-    subject: 'Nowe wiadomości w Twojej skrzynce OpenAthlete',
+    subject: 'Nowe wiadomości w Twojej skrzynce MetaRunners',
     title: 'Nowe wiadomości w Twojej skrzynce',
     preview: (count: number) => {
       if (count <= 1) return 'Nowa wiadomość w rozmowie';
@@ -117,15 +117,15 @@ const translations = {
     },
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `Masz nowe wiadomości w rozmowie „${threadTitle}” w OpenAthlete.`
-        : 'Masz nowe wiadomości w jednej ze swoich rozmów w OpenAthlete.',
+        ? `Masz nowe wiadomości w rozmowie „${threadTitle}” w MetaRunners.`
+        : 'Masz nowe wiadomości w jednej ze swoich rozmów w MetaRunners.',
     openInbox: 'Otwórz skrzynkę',
     footerNote:
       'Te wiadomości zostały zebrane razem, aby nie przychodził osobny e-mail o każdej z nich.',
     from: (senderName: string, time: string) => `Od ${senderName} — ${time}`,
   },
   NL: {
-    subject: 'Nieuwe berichten in je OpenAthlete-inbox',
+    subject: 'Nieuwe berichten in je MetaRunners-inbox',
     title: 'Nieuwe berichten in je inbox',
     preview: (count: number) =>
       count > 1
@@ -133,8 +133,8 @@ const translations = {
         : 'Nieuw bericht in een gesprek',
     intro: (threadTitle?: string | null) =>
       threadTitle
-        ? `Je hebt nieuwe berichten ontvangen in het gesprek ‘${threadTitle}’ op OpenAthlete.`
-        : 'Je hebt nieuwe berichten ontvangen in een van je gesprekken op OpenAthlete.',
+        ? `Je hebt nieuwe berichten ontvangen in het gesprek ‘${threadTitle}’ op MetaRunners.`
+        : 'Je hebt nieuwe berichten ontvangen in een van je gesprekken op MetaRunners.',
     openInbox: 'Inbox openen',
     footerNote:
       'Deze berichten zijn gebundeld, zodat je niet voor elk bericht apart een e-mail krijgt.',

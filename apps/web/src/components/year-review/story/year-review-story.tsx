@@ -154,7 +154,7 @@ export default function YearReviewStory({ review, onClose }: P) {
       </div>
       <div className="yr-stage-brand" aria-hidden>
         <BrandLogoLayers />
-        OpenAthlete
+        MetaRunners
       </div>
       <button
         type="button"
@@ -202,7 +202,7 @@ export default function YearReviewStory({ review, onClose }: P) {
                 {review.firstName?.charAt(0) ?? <BrandLogoLayers />}
               </span>
               <span>
-                {review.firstName ?? 'OpenAthlete'}{' '}
+                {review.firstName ?? 'MetaRunners'}{' '}
                 <small>· {m.year_review_title({ year: review.year })}</small>
               </span>
             </p>

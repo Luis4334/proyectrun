@@ -194,9 +194,9 @@ export class CorosAdapter implements ProviderAdapter {
 
     const course: CorosCourse = {
       sportType: COROS_SPORT.RUNNING,
-      courseName: 'Cancelled in OpenAthlete',
+      courseName: 'Cancelled in MetaRunners',
       courseDescription:
-        'This session moved or was removed in OpenAthlete. Delete it in the COROS app.',
+        'This session moved or was removed in MetaRunners. Delete it in the COROS app.',
       sections: [{ sectionType: 2, targetType: 4 }],
     };
     await this.corosProviderService.callTool(

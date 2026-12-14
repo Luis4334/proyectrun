@@ -108,7 +108,7 @@ export function RideSummary({
     setSaving(true);
     try {
       const bytes = await encodeRideFit(outcome.record, {
-        productName: 'OpenAthlete World',
+        productName: 'MetaRunners World',
       });
       const stamp = new Date(outcome.record.startedAt)
         .toISOString()

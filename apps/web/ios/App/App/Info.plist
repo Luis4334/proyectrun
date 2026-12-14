@@ -5,7 +5,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>en</string>
     <key>CFBundleDisplayName</key>
-    <string>OpenAthlete</string>
+    <string>MetaRunners</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -32,10 +32,10 @@
       <dict>
         <!-- Provider connections come back through it, see native-oauth.ts -->
         <key>CFBundleURLName</key>
-        <string>org.openathlete</string>
+        <string>org.metarunners</string>
         <key>CFBundleURLSchemes</key>
         <array>
-          <string>org.openathlete</string>
+          <string>org.metarunners</string>
         </array>
       </dict>
     </array>
@@ -81,13 +81,13 @@
     <key>ITSAppUsesNonExemptEncryption</key>
     <false/>
     <key>NSBluetoothAlwaysUsageDescription</key>
-    <string>OpenAthlete World connects to your smart trainer, power meter, cadence sensor and heart rate strap over Bluetooth.</string>
+    <string>MetaRunners World connects to your smart trainer, power meter, cadence sensor and heart rate strap over Bluetooth.</string>
     <key>NSHealthShareUsageDescription</key>
-    <string>OpenAthlete reads your workouts (route, heart rate, power), sleep, resting heart rate, HRV, weight and other daily values from Apple Health and sends them to your OpenAthlete account, to show them in your calendar and compute your training load. You choose what to share, and nothing is written to Apple Health.</string>
+    <string>MetaRunners reads your workouts (route, heart rate, power), sleep, resting heart rate, HRV, weight and other daily values from Apple Health and sends them to your MetaRunners account, to show them in your calendar and compute your training load. You choose what to share, and nothing is written to Apple Health.</string>
     <key>NSHealthUpdateUsageDescription</key>
-    <string>OpenAthlete only reads Apple Health and never writes to it: no workout or value is saved to Health. iOS asks every app that uses HealthKit for this description.</string>
+    <string>MetaRunners only reads Apple Health and never writes to it: no workout or value is saved to Health. iOS asks every app that uses HealthKit for this description.</string>
     <key>NSMicrophoneUsageDescription</key>
-    <string>OpenAthlete needs access to your microphone to record audio feedback for your
+    <string>MetaRunners needs access to your microphone to record audio feedback for your
       activities.</string>
     <key>UIBackgroundModes</key>
     <array>

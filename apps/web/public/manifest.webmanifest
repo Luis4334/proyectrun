@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "OpenAthlete",
-  "short_name": "OpenAthlete",
-  "description": "Training planning and analysis for athletes and coaches.",
+  "name": "MetaRunners by Coach Luis",
+  "short_name": "MetaRunners",
+  "description": "MetaRunners by Coach Luis: weekly running plans, tracking and achievements for the club's athletes.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

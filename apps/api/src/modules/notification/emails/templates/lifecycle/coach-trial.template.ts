@@ -57,7 +57,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'votre essai Coach a commencé',
       preview: '30 jours, sans carte : rien ne sera prélevé.',
       body: (v) =>
-        `Sur OpenAthlete, le coaching est gratuit jusqu'à ${v.freeLimit} athlètes. Au-delà, c'est le plan Coach, et il vient de démarrer pour vous à l'essai : gratuitement, jusqu'au ${v.date}, sans carte. Rien ne sera prélevé à la fin.`,
+        `Sur MetaRunners, le coaching est gratuit jusqu'à ${v.freeLimit} athlètes. Au-delà, c'est le plan Coach, et il vient de démarrer pour vous à l'essai : gratuitement, jusqu'au ${v.date}, sans carte. Rien ne sera prélevé à la fin.`,
       during: (v) =>
         `Pendant l'essai, vous pouvez coacher jusqu'à ${v.coachLimit} athlètes et utiliser les outils coach : tableau d'équipe, seuils, comparaisons, messages groupés et programmés. Vos athlètes ne paient rien.`,
       after: (v) =>
@@ -74,7 +74,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `Après l'essai, le coaching reste gratuit jusqu'à ${v.freeLimit} athlètes. Les outils coach se verrouilleront de nouveau ; ce que vous avez réglé reste en place.`,
       offer: (v) =>
-        `Le plan Coach coûte ${v.monthPrice} par mois ou ${v.yearPrice} par an, jusqu'à ${v.coachLimit} athlètes. C'est lui qui finance OpenAthlete.`,
+        `Le plan Coach coûte ${v.monthPrice} par mois ou ${v.yearPrice} par an, jusqu'à ${v.coachLimit} athlètes. C'est lui qui finance MetaRunners.`,
       cta: 'Voir les plans',
     },
   },
@@ -83,7 +83,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'your Coach trial has started',
       preview: '30 days, no card: nothing will be charged.',
       body: (v) =>
-        `On OpenAthlete, coaching is free up to ${v.freeLimit} athletes. Beyond that comes the Coach plan, and it has just started for you as a trial: free until ${v.date}, with no card. Nothing will be charged at the end.`,
+        `On MetaRunners, coaching is free up to ${v.freeLimit} athletes. Beyond that comes the Coach plan, and it has just started for you as a trial: free until ${v.date}, with no card. Nothing will be charged at the end.`,
       during: (v) =>
         `During the trial you can coach up to ${v.coachLimit} athletes and use the coach tools: team dashboard, thresholds, comparisons, group and scheduled messages. Your athletes pay nothing.`,
       after: (v) =>
@@ -100,7 +100,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `After the trial, coaching stays free up to ${v.freeLimit} athletes. The coach tools lock again; what you have set up stays in place.`,
       offer: (v) =>
-        `The Coach plan costs ${v.monthPrice} a month or ${v.yearPrice} a year, for up to ${v.coachLimit} athletes. It is what funds OpenAthlete.`,
+        `The Coach plan costs ${v.monthPrice} a month or ${v.yearPrice} a year, for up to ${v.coachLimit} athletes. It is what funds MetaRunners.`,
       cta: 'See the plans',
     },
   },
@@ -109,7 +109,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'la tua prova Coach è iniziata',
       preview: '30 giorni, senza carta: non verrà addebitato nulla.',
       body: (v) =>
-        `Su OpenAthlete allenare è gratuito fino a ${v.freeLimit} atleti. Oltre c'è il piano Coach, che è appena partito per te in prova: gratis fino al ${v.date}, senza carta. Alla fine non verrà addebitato nulla.`,
+        `Su MetaRunners allenare è gratuito fino a ${v.freeLimit} atleti. Oltre c'è il piano Coach, che è appena partito per te in prova: gratis fino al ${v.date}, senza carta. Alla fine non verrà addebitato nulla.`,
       during: (v) =>
         `Durante la prova puoi seguire fino a ${v.coachLimit} atleti e usare gli strumenti coach: tabella della squadra, soglie, confronti, messaggi di gruppo e programmati. I tuoi atleti non pagano nulla.`,
       after: (v) =>
@@ -126,7 +126,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `Dopo la prova, allenare resta gratuito fino a ${v.freeLimit} atleti. Gli strumenti coach torneranno bloccati; ciò che hai impostato resta al suo posto.`,
       offer: (v) =>
-        `Il piano Coach costa ${v.monthPrice} al mese o ${v.yearPrice} all'anno, fino a ${v.coachLimit} atleti. È ciò che finanzia OpenAthlete.`,
+        `Il piano Coach costa ${v.monthPrice} al mese o ${v.yearPrice} all'anno, fino a ${v.coachLimit} atleti. È ciò che finanzia MetaRunners.`,
       cta: 'Vedi i piani',
     },
   },
@@ -135,7 +135,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'tu prueba de Coach ha empezado',
       preview: '30 días, sin tarjeta: no se cobrará nada.',
       body: (v) =>
-        `En OpenAthlete, entrenar a otros es gratis hasta ${v.freeLimit} atletas. A partir de ahí está el plan Coach, que acaba de empezar para ti en prueba: gratis hasta el ${v.date}, sin tarjeta. Al final no se cobrará nada.`,
+        `En MetaRunners, entrenar a otros es gratis hasta ${v.freeLimit} atletas. A partir de ahí está el plan Coach, que acaba de empezar para ti en prueba: gratis hasta el ${v.date}, sin tarjeta. Al final no se cobrará nada.`,
       during: (v) =>
         `Durante la prueba puedes entrenar hasta ${v.coachLimit} atletas y usar las herramientas de entrenador: tabla del equipo, umbrales, comparaciones, mensajes de grupo y programados. Tus atletas no pagan nada.`,
       after: (v) =>
@@ -152,7 +152,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `Después de la prueba, entrenar sigue siendo gratis hasta ${v.freeLimit} atletas. Las herramientas de entrenador volverán a bloquearse; lo que has configurado se queda como está.`,
       offer: (v) =>
-        `El plan Coach cuesta ${v.monthPrice} al mes o ${v.yearPrice} al año, hasta ${v.coachLimit} atletas. Es lo que financia OpenAthlete.`,
+        `El plan Coach cuesta ${v.monthPrice} al mes o ${v.yearPrice} al año, hasta ${v.coachLimit} atletas. Es lo que financia MetaRunners.`,
       cta: 'Ver los planes',
     },
   },
@@ -161,7 +161,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'seu teste do Coach começou',
       preview: '30 dias, sem cartão: nada será cobrado.',
       body: (v) =>
-        `No OpenAthlete, treinar outras pessoas é gratuito até ${v.freeLimit} atletas. Além disso há o plano Coach, que acabou de começar para você em teste: grátis até ${v.date}, sem cartão. Nada será cobrado no final.`,
+        `No MetaRunners, treinar outras pessoas é gratuito até ${v.freeLimit} atletas. Além disso há o plano Coach, que acabou de começar para você em teste: grátis até ${v.date}, sem cartão. Nada será cobrado no final.`,
       during: (v) =>
         `Durante o teste, você pode treinar até ${v.coachLimit} atletas e usar as ferramentas de treinador: painel da equipe, limites, comparações, mensagens em grupo e agendadas. Seus atletas não pagam nada.`,
       after: (v) =>
@@ -178,7 +178,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `Depois do teste, treinar continua gratuito até ${v.freeLimit} atletas. As ferramentas de treinador voltarão a ficar bloqueadas; o que você configurou continua no lugar.`,
       offer: (v) =>
-        `O plano Coach custa ${v.monthPrice} por mês ou ${v.yearPrice} por ano, até ${v.coachLimit} atletas. É ele que financia o OpenAthlete.`,
+        `O plano Coach custa ${v.monthPrice} por mês ou ${v.yearPrice} por ano, até ${v.coachLimit} atletas. É ele que financia o MetaRunners.`,
       cta: 'Ver os planos',
     },
   },
@@ -187,7 +187,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'dein Coach-Test hat begonnen',
       preview: '30 Tage, ohne Karte: Es wird nichts abgebucht.',
       body: (v) =>
-        `Bei OpenAthlete ist Coaching bis zu ${v.freeLimit} Athleten kostenlos. Darüber gibt es den Coach-Tarif, und er hat für dich gerade als Test begonnen: kostenlos bis zum ${v.date}, ohne Karte. Am Ende wird nichts abgebucht.`,
+        `Bei MetaRunners ist Coaching bis zu ${v.freeLimit} Athleten kostenlos. Darüber gibt es den Coach-Tarif, und er hat für dich gerade als Test begonnen: kostenlos bis zum ${v.date}, ohne Karte. Am Ende wird nichts abgebucht.`,
       during: (v) =>
         `Während des Tests kannst du bis zu ${v.coachLimit} Athleten betreuen und die Coach-Werkzeuge nutzen: Team-Übersicht, Schwellen, Vergleiche, Gruppen- und geplante Nachrichten. Deine Athleten zahlen nichts.`,
       after: (v) =>
@@ -204,7 +204,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `Nach dem Test bleibt Coaching bis zu ${v.freeLimit} Athleten kostenlos. Die Coach-Werkzeuge werden wieder gesperrt; was du eingerichtet hast, bleibt bestehen.`,
       offer: (v) =>
-        `Der Coach-Tarif kostet ${v.monthPrice} im Monat oder ${v.yearPrice} im Jahr, für bis zu ${v.coachLimit} Athleten. Er finanziert OpenAthlete.`,
+        `Der Coach-Tarif kostet ${v.monthPrice} im Monat oder ${v.yearPrice} im Jahr, für bis zu ${v.coachLimit} Athleten. Er finanziert MetaRunners.`,
       cta: 'Tarife ansehen',
     },
   },
@@ -213,7 +213,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'Twój okres próbny Coach się rozpoczął',
       preview: '30 dni, bez karty: nic nie zostanie pobrane.',
       body: (v) =>
-        `W OpenAthlete prowadzenie zawodników jest bezpłatne do ${v.freeLimit} osób. Powyżej jest plan Coach, który właśnie rozpoczął się dla Ciebie na próbę: bezpłatnie do ${v.date}, bez karty. Na koniec nic nie zostanie pobrane.`,
+        `W MetaRunners prowadzenie zawodników jest bezpłatne do ${v.freeLimit} osób. Powyżej jest plan Coach, który właśnie rozpoczął się dla Ciebie na próbę: bezpłatnie do ${v.date}, bez karty. Na koniec nic nie zostanie pobrane.`,
       during: (v) =>
         `W okresie próbnym możesz prowadzić do ${v.coachLimit} zawodników i korzystać z narzędzi trenera: tabeli zespołu, progów, porównań, wiadomości grupowych i zaplanowanych. Twoi zawodnicy nic nie płacą.`,
       after: (v) =>
@@ -230,7 +230,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `Po okresie próbnym prowadzenie zawodników pozostaje bezpłatne do ${v.freeLimit} osób. Narzędzia trenera znów zostaną zablokowane; to, co masz ustawione, zostaje.`,
       offer: (v) =>
-        `Plan Coach kosztuje ${v.monthPrice} miesięcznie lub ${v.yearPrice} rocznie, do ${v.coachLimit} zawodników. To on finansuje OpenAthlete.`,
+        `Plan Coach kosztuje ${v.monthPrice} miesięcznie lub ${v.yearPrice} rocznie, do ${v.coachLimit} zawodników. To on finansuje MetaRunners.`,
       cta: 'Zobacz plany',
     },
   },
@@ -239,7 +239,7 @@ const translations: Record<EmailLanguage, Texts> = {
       subject: 'je Coach-proefperiode is begonnen',
       preview: '30 dagen, zonder kaart: er wordt niets afgeschreven.',
       body: (v) =>
-        `Bij OpenAthlete is coachen gratis tot ${v.freeLimit} atleten. Daarboven is er het Coach-abonnement, en dat is net voor jou op proef gestart: gratis tot ${v.date}, zonder kaart. Aan het eind wordt er niets afgeschreven.`,
+        `Bij MetaRunners is coachen gratis tot ${v.freeLimit} atleten. Daarboven is er het Coach-abonnement, en dat is net voor jou op proef gestart: gratis tot ${v.date}, zonder kaart. Aan het eind wordt er niets afgeschreven.`,
       during: (v) =>
         `Tijdens de proefperiode kun je tot ${v.coachLimit} atleten coachen en de coachtools gebruiken: teamoverzicht, drempels, vergelijkingen, groeps- en geplande berichten. Je atleten betalen niets.`,
       after: (v) =>
@@ -256,7 +256,7 @@ const translations: Record<EmailLanguage, Texts> = {
       within: (v) =>
         `Na de proefperiode blijft coachen gratis tot ${v.freeLimit} atleten. De coachtools gaan weer op slot; wat je hebt ingesteld blijft staan.`,
       offer: (v) =>
-        `Het Coach-abonnement kost ${v.monthPrice} per maand of ${v.yearPrice} per jaar, tot ${v.coachLimit} atleten. Het financiert OpenAthlete.`,
+        `Het Coach-abonnement kost ${v.monthPrice} per maand of ${v.yearPrice} per jaar, tot ${v.coachLimit} atleten. Het financiert MetaRunners.`,
       cta: 'Bekijk de abonnementen',
     },
   },

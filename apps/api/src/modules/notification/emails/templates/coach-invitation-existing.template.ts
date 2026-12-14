@@ -11,7 +11,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} te invita a ser su entrenador`,
     description: (athleteName: string) =>
-      `${athleteName} te invita a ser su entrenador en OpenAthlete. Puedes aceptar o rechazar la invitación en los ajustes.`,
+      `${athleteName} te invita a ser su entrenador en MetaRunners. Puedes aceptar o rechazar la invitación en los ajustes.`,
     buttonLabel: 'Ver invitaciones',
     linkNote: (url: string) =>
       `Si el botón no funciona, copia y pega este enlace en tu navegador: ${url}`,
@@ -23,7 +23,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} vous invite à devenir son coach`,
     description: (athleteName: string) =>
-      `${athleteName} vous invite à devenir son coach sur OpenAthlete. Vous pouvez accepter ou refuser cette invitation dans vos paramètres.`,
+      `${athleteName} vous invite à devenir son coach sur MetaRunners. Vous pouvez accepter ou refuser cette invitation dans vos paramètres.`,
     buttonLabel: 'Voir les invitations',
     linkNote: (url: string) =>
       `Si le bouton ne fonctionne pas, copiez-collez ce lien dans votre navigateur : ${url}`,
@@ -35,7 +35,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} invites you to become their coach`,
     description: (athleteName: string) =>
-      `${athleteName} invites you to become their coach on OpenAthlete. You can accept or decline this invitation in your settings.`,
+      `${athleteName} invites you to become their coach on MetaRunners. You can accept or decline this invitation in your settings.`,
     buttonLabel: 'View invitations',
     linkNote: (url: string) =>
       `If the button doesn't work, copy and paste this link into your browser: ${url}`,
@@ -47,7 +47,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} ti invita a diventare il suo coach`,
     description: (athleteName: string) =>
-      `${athleteName} ti invita a diventare il suo coach su OpenAthlete. Puoi accettare o rifiutare questo invito nelle tue impostazioni.`,
+      `${athleteName} ti invita a diventare il suo coach su MetaRunners. Puoi accettare o rifiutare questo invito nelle tue impostazioni.`,
     buttonLabel: 'Visualizza gli inviti',
     linkNote: (url: string) =>
       `Se il pulsante non funziona, copia e incolla questo link nel tuo browser: ${url}`,
@@ -59,7 +59,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} convida você a assumir o papel de treinador`,
     description: (athleteName: string) =>
-      `${athleteName} convida você a assumir o papel de treinador no OpenAthlete. Você pode aceitar ou recusar o convite nas configurações.`,
+      `${athleteName} convida você a assumir o papel de treinador no MetaRunners. Você pode aceitar ou recusar o convite nas configurações.`,
     buttonLabel: 'Ver convites',
     linkNote: (url: string) =>
       `Se o botão não funcionar, copie e cole este link no seu navegador: ${url}`,
@@ -71,7 +71,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} möchte von dir gecoacht werden`,
     description: (athleteName: string) =>
-      `${athleteName} möchte auf OpenAthlete von dir gecoacht werden. Du kannst die Einladung in deinen Einstellungen annehmen oder ablehnen.`,
+      `${athleteName} möchte auf MetaRunners von dir gecoacht werden. Du kannst die Einladung in deinen Einstellungen annehmen oder ablehnen.`,
     buttonLabel: 'Einladungen ansehen',
     linkNote: (url: string) =>
       `Falls der Button nicht funktioniert, kopiere diesen Link in deinen Browser: ${url}`,
@@ -83,7 +83,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} zaprasza Cię do roli swojego trenera`,
     description: (athleteName: string) =>
-      `${athleteName} zaprasza Cię do roli swojego trenera w OpenAthlete. Możesz przyjąć lub odrzucić to zaproszenie w ustawieniach.`,
+      `${athleteName} zaprasza Cię do roli swojego trenera w MetaRunners. Możesz przyjąć lub odrzucić to zaproszenie w ustawieniach.`,
     buttonLabel: 'Zobacz zaproszenia',
     linkNote: (url: string) =>
       `Jeśli przycisk nie działa, skopiuj ten link i wklej go w przeglądarce: ${url}`,
@@ -95,7 +95,7 @@ const translations = {
     preview: (athleteName: string) =>
       `${athleteName} vraagt je om zijn of haar coach te worden`,
     description: (athleteName: string) =>
-      `${athleteName} vraagt je om zijn of haar coach te worden op OpenAthlete. Je kunt deze uitnodiging accepteren of weigeren in je instellingen.`,
+      `${athleteName} vraagt je om zijn of haar coach te worden op MetaRunners. Je kunt deze uitnodiging accepteren of weigeren in je instellingen.`,
     buttonLabel: 'Uitnodigingen bekijken',
     linkNote: (url: string) =>
       `Werkt de knop niet? Kopieer deze link en plak hem in je browser: ${url}`,

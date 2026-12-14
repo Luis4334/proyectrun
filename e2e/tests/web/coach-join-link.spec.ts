@@ -93,7 +93,7 @@ test('an athlete who opens the link signed out is linked once signed in', async 
   await page.goto(`/join/${token}`);
   await expect(
     page.getByRole('heading', {
-      name: 'Ana A. invites you to train with them on OpenAthlete',
+      name: 'Ana A. invites you to train with them on MetaRunners',
     }),
   ).toBeVisible();
   await expect(page.getByRole('link', { name: 'Log in' })).toBeVisible();
@@ -144,6 +144,6 @@ test('an unknown join link says so', async ({ page }) => {
     page.getByRole('heading', { name: 'This link no longer works' }),
   ).toBeVisible();
   await expect(
-    page.getByRole('link', { name: 'Go to OpenAthlete' }),
+    page.getByRole('link', { name: 'Go to MetaRunners' }),
   ).toBeVisible();
 });

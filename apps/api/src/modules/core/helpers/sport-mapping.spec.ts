@@ -78,7 +78,7 @@ describe('Strava RPE mapping', () => {
 });
 
 describe('Garmin RPE mapping', () => {
-  it('maps Garmin 0-100 workoutRpe values to OpenAthlete 0.0-1.0 scale', () => {
+  it('maps Garmin 0-100 workoutRpe values to MetaRunners 0.0-1.0 scale', () => {
     expect(mapGarminRpe(10)).toBe(0.1);
     expect(mapGarminRpe(50)).toBe(0.5);
     expect(mapGarminRpe(70)).toBe(0.7);

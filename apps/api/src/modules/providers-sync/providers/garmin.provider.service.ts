@@ -727,7 +727,7 @@ export class GarminProviderService
       // refuses the request (400): retrying would not change it
       if (status === 412) {
         throw new BadRequestException(
-          'This Garmin user does not share their history with OpenAthlete',
+          'This Garmin user does not share their history with MetaRunners',
         );
       }
       if (status === 400) {

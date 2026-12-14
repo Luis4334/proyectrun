@@ -18,47 +18,47 @@ const htmlLanguages: Record<EmailLanguage, string> = {
 const footers = {
   FR: {
     account:
-      'Vous recevez cet email suite à une action sur votre compte OpenAthlete.',
+      'Vous recevez cet email suite à une action sur votre compte MetaRunners.',
     unsubscribe: 'Ne plus recevoir ces emails',
     preferences: 'Gérer mes emails',
   },
   EN: {
     account:
-      'You received this email following an action on your OpenAthlete account.',
+      'You received this email following an action on your MetaRunners account.',
     unsubscribe: 'Stop these emails',
     preferences: 'Email settings',
   },
   IT: {
     account:
-      'Ricevi questa email in seguito a un’azione sul tuo account OpenAthlete.',
+      'Ricevi questa email in seguito a un’azione sul tuo account MetaRunners.',
     unsubscribe: 'Non ricevere più queste email',
     preferences: 'Gestisci le email',
   },
   ES: {
-    account: 'Recibes este correo por una acción en tu cuenta de OpenAthlete.',
+    account: 'Recibes este correo por una acción en tu cuenta de MetaRunners.',
     unsubscribe: 'No recibir más estos correos',
     preferences: 'Gestionar mis correos',
   },
   PT_BR: {
-    account: 'Você recebeu este e-mail após uma ação na sua conta OpenAthlete.',
+    account: 'Você recebeu este e-mail após uma ação na sua conta MetaRunners.',
     unsubscribe: 'Não receber mais estes e-mails',
     preferences: 'Gerenciar meus e-mails',
   },
   DE: {
     account:
-      'Du erhältst diese E-Mail aufgrund einer Aktion in deinem OpenAthlete-Konto.',
+      'Du erhältst diese E-Mail aufgrund einer Aktion in deinem MetaRunners-Konto.',
     unsubscribe: 'Diese E-Mails abbestellen',
     preferences: 'E-Mail-Einstellungen verwalten',
   },
   PL: {
     account:
-      'Otrzymujesz tę wiadomość w związku z działaniem na Twoim koncie OpenAthlete.',
+      'Otrzymujesz tę wiadomość w związku z działaniem na Twoim koncie MetaRunners.',
     unsubscribe: 'Nie chcę więcej tych wiadomości',
     preferences: 'Ustawienia e-maili',
   },
   NL: {
     account:
-      'Je ontvangt deze e-mail naar aanleiding van een actie in je OpenAthlete-account.',
+      'Je ontvangt deze e-mail naar aanleiding van een actie in je MetaRunners-account.',
     unsubscribe: 'Geen e-mails meer van dit soort',
     preferences: 'E-mailinstellingen',
   },
@@ -130,7 +130,7 @@ export function renderEmail({
             <tr>
               <td style="padding:28px 36px 4px 36px;">
                 <a href="${brand.siteUrl}" style="text-decoration:none;">
-                  <img src="${brand.logoUrl}" alt="OpenAthlete" width="32" height="32" style="display:inline-block;vertical-align:middle;border:0;outline:none;" /><span style="display:inline-block;vertical-align:middle;margin-left:8px;font-size:16px;line-height:32px;font-weight:600;letter-spacing:-0.01em;color:${brand.ink};">OpenAthlete</span>
+                  <img src="${brand.logoUrl}" alt="MetaRunners" width="32" height="32" style="display:inline-block;vertical-align:middle;border:0;outline:none;" /><span style="display:inline-block;vertical-align:middle;margin-left:8px;font-size:16px;line-height:32px;font-weight:600;letter-spacing:-0.01em;color:${brand.ink};">MetaRunners</span>
                 </a>
               </td>
             </tr>

@@ -45,7 +45,7 @@ function draw(
 
   context.fillStyle = muted;
   context.font = '400 36px system-ui, sans-serif';
-  context.fillText('OpenAthlete', 90, SIZE.height - 90);
+  context.fillText('MetaRunners', 90, SIZE.height - 90);
   if (attribution) {
     // Garmin requires its attribution on every image made from its data
     context.font = '400 26px system-ui, sans-serif';

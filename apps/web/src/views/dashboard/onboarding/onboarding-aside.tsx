@@ -1,5 +1,5 @@
 import authBackground from '@/assets/images/auth/background.webp';
-import logoWhiteSrc from '@/assets/logos/logo_white.svg';
+import logoWhiteSrc from '@/assets/logos/metarunners-white.png';
 import { m } from '@/paraglide/messages';
 import { cn } from '@/utils/shadcn';
 import { Check } from 'lucide-react';
@@ -45,7 +45,7 @@ export function OnboardingAside({
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/55 to-black/30" />
       <div className="relative flex flex-1 flex-col justify-between p-10 pt-[calc(2.5rem+var(--safe-top))] text-white xl:p-14">
-        <img src={logoWhiteSrc} alt="OpenAthlete" className="h-7 w-fit" />
+        <img src={logoWhiteSrc} alt="MetaRunners" className="h-7 w-fit" />
         <div className="flex max-w-md flex-col gap-8">
           <div className="flex flex-col gap-3">
             <h2 className="text-3xl font-bold tracking-tight text-balance xl:text-4xl">

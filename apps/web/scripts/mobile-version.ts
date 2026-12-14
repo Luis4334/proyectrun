@@ -11,6 +11,8 @@
  *
  *   node scripts/mobile-version.ts v1.4.2-rc.3
  */
+import { resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 export interface MobileVersion {
   /** Android versionName: the tag without its leading "v" */
@@ -69,7 +71,7 @@ export function mobileVersionFromTag(tag: string): MobileVersion {
   };
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
   const tag = process.argv[2];
   if (!tag) {
     console.error('Usage: node scripts/mobile-version.ts <tag>');

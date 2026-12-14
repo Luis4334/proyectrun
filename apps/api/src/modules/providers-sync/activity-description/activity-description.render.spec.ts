@@ -54,7 +54,7 @@ describe('renderActivityDescription', () => {
         '🗽 Dénivelé : 1,9× la statue de la Liberté',
         '🏃 28 % d’un marathon',
         '',
-        '⚡ Analyse par OpenAthlete · openathlete.org',
+        '⚡ Analyse par MetaRunners · openathlete.org',
       ].join('\n'),
     );
   });
@@ -80,7 +80,7 @@ describe('renderActivityDescription', () => {
 
   it('falls back to English for an unknown language', () => {
     expect(renderActivityDescription(hotRun, 'XX')).toContain(
-      '⚡ Analysis by OpenAthlete',
+      '⚡ Analysis by MetaRunners',
     );
   });
 
@@ -200,6 +200,12 @@ describe('mergeDescription', () => {
     );
     expect(mergeDescription('', block)).toBe(block);
     expect(mergeDescription(null, block)).toBe(block);
+  });
+
+  it('preserves a block written before the rebrand', () => {
+    expect(
+      mergeDescription('Analysis by OpenAthlete · openathlete.org', block),
+    ).toBeNull();
   });
 
   it('never writes the block twice', () => {
