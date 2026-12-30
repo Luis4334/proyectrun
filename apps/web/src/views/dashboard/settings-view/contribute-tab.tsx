@@ -7,7 +7,7 @@ import { Coffee, ExternalLink, Github } from 'lucide-react';
 
 import { SettingsPanel, SettingsRow } from './settings-section';
 
-const GITHUB_REPO_URL = 'https://github.com/openathleteorg/openathlete';
+const GITHUB_REPO_URL = 'https://github.com/Luis4334/proyectrun';
 
 export function ContributeTab() {
   // Store rules: donations outside the app's own in-app purchase are refused

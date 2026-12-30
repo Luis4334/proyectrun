@@ -18,6 +18,7 @@ import {
   formatCompactDuration,
   formatCompactKilometers,
 } from '@/components/calendar/utils/week-summary';
+import { WorkoutMiniProfile } from '@/components/calendar/workout-mini-profile';
 import { GarminAttribution } from '@/components/garmin-attribution/garmin-attribution';
 import { garminActivityLabel } from '@/components/garmin-attribution/garmin-source';
 import { InviteCard } from '@/components/invite/invite-card';
@@ -115,6 +116,15 @@ function EventRow({ event, showDay }: { event: Event; showDay?: boolean }) {
         <span className="block truncate text-sm text-muted-foreground">
           {facts.join(' · ')}
         </span>
+        {event.type === EVENT_TYPE.TRAINING &&
+          (event.workout?.steps.length ?? 0) > 0 && (
+            <WorkoutMiniProfile
+              steps={event.workout!.steps}
+              sport={event.sport}
+              athleteId={event.athleteId}
+              className="mt-1.5"
+            />
+          )}
         {garminLabel && (
           <span
             className="block truncate text-xs text-muted-foreground"

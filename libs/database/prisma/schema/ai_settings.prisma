@@ -18,6 +18,8 @@ enum AiTask {
   ACTIVITY_SUMMARY
   /// Voice notes turned into text (Whisper, on the instance key)
   VOICE_TRANSCRIPTION
+  /// A coach's plan PDF turned into weeks of sessions
+  PLAN_IMPORT
 
   @@map("ai_task")
 }

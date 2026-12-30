@@ -59,6 +59,17 @@ export function AuthLayout({ children }: P) {
             {children}
           </div>
         </div>
+        <p className="text-center text-[11px] leading-4 text-muted-foreground/50">
+          MetaRunners · AGPL-3.0 ·{' '}
+          <a
+            href="https://github.com/Luis4334/proyectrun"
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-muted-foreground"
+          >
+            {m.source_code()}
+          </a>
+        </p>
       </div>
       <div className="relative hidden bg-muted lg:block">
         <img

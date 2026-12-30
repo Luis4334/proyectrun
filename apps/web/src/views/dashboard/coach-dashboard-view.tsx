@@ -25,6 +25,7 @@ import {
   DemoBadge,
 } from '@/components/coach/demo-athlete';
 import { GarminAttribution } from '@/components/garmin-attribution/garmin-attribution';
+import { PlanImportDialog } from '@/components/plan-import/plan-import-dialog';
 import { useFeaturePaywall } from '@/components/supporter-perks/feature-paywall';
 import { ButtonLock, SupporterMark } from '@/components/supporter-perks/locks';
 import { SupporterBadge } from '@/components/supporter-perks/supporter-badge';
@@ -61,6 +62,7 @@ import {
   Calendar,
   CheckCircle2,
   Columns3,
+  FileUp,
   MessageCircle,
   NotebookPen,
   Users,
@@ -380,6 +382,7 @@ export function CoachDashboardView() {
     });
   const [comparing, setComparing] = useState(false);
   const [editingThresholds, setEditingThresholds] = useState(false);
+  const [importingPlan, setImportingPlan] = useState(false);
   const groupOptions = useGroupFilterOptions();
   const [groupFilter, setGroupFilter] = useState('all');
   const selectedGroup = groupOptions.find(
@@ -468,6 +471,14 @@ export function CoachDashboardView() {
             <Bell className="h-4 w-4" />
             {m.coach_thresholds_button()}
           </Button>
+          <Button
+            variant="outline"
+            onClick={() => setImportingPlan(true)}
+            data-plan-import
+          >
+            <FileUp className="h-4 w-4" />
+            {m.plan_import_button()}
+          </Button>
           <Button variant="outline" asChild>
             <Link to={getPath(['dashboard', 'notes'])}>
               <NotebookPen className="h-4 w-4" />
@@ -544,6 +555,10 @@ export function CoachDashboardView() {
       <ThresholdsDialog
         open={editingThresholds}
         onClose={() => setEditingThresholds(false)}
+      />
+      <PlanImportDialog
+        open={importingPlan}
+        onClose={() => setImportingPlan(false)}
       />
 
       {isLoading ? (

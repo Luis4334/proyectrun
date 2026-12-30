@@ -333,6 +333,11 @@ export const routes = {
     generateEvent: '/agent/ai/events/generate',
     modifyEvent: '/agent/ai/events/modify',
   },
+  planImport: {
+    create: '/plan-import',
+    get: (id: string) => `/plan-import/${id}`,
+    confirm: (id: string) => `/plan-import/${id}/confirm`,
+  },
   mcp: {
     info: '/mcp/info',
     connections: '/mcp/connections',

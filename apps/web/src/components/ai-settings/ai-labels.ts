@@ -18,6 +18,8 @@ export function aiTaskLabel(task: AiTask): string {
       return m.ai_task_training_load_estimation();
     case AiTask.ACTIVITY_SUMMARY:
       return m.ai_task_activity_summary();
+    case AiTask.PLAN_IMPORT:
+      return m.ai_task_plan_import();
   }
 }
 

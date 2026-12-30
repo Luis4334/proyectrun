@@ -34,6 +34,7 @@ import { McpModule } from './mcp/mcp.module';
 import { MessagesModule } from './messages/messages.module';
 import { MigrationModule } from './migration/migration.module';
 import { NotificationModule } from './notification';
+import { PlanImportModule } from './plan-import/plan-import.module';
 import { PrismaModule } from './prisma/prisma.module';
 import { ProvidersSyncModule } from './providers-sync/providers-sync.module';
 import { QuestionnaireModule } from './questionnaire/questionnaire.module';
@@ -75,6 +76,7 @@ import { WorldModule } from './world/world.module';
     NotificationModule,
     ProvidersSyncModule,
     QueueModule,
+    PlanImportModule,
     SeoPlanModule,
     SubscriptionModule,
     WorldModule,

@@ -9,6 +9,7 @@ export enum AiTask {
   FEEDBACK_EXTRACTION = 'FEEDBACK_EXTRACTION',
   TRAINING_LOAD_ESTIMATION = 'TRAINING_LOAD_ESTIMATION',
   ACTIVITY_SUMMARY = 'ACTIVITY_SUMMARY',
+  PLAN_IMPORT = 'PLAN_IMPORT',
 }
 
 /** Every task an AI feature runs, i.e. all of them but DEFAULT. */
@@ -19,6 +20,7 @@ export const AI_FEATURE_TASKS = [
   AiTask.FEEDBACK_EXTRACTION,
   AiTask.TRAINING_LOAD_ESTIMATION,
   AiTask.ACTIVITY_SUMMARY,
+  AiTask.PLAN_IMPORT,
 ] as const;
 export type AiFeatureTask = (typeof AI_FEATURE_TASKS)[number];
 

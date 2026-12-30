@@ -1,4 +1,6 @@
 import { useAcceptClubJoinMutation, useClubJoinInfoQuery } from '@/api/club';
+import logoWhiteSrc from '@/assets/logos/metarunners-white.png';
+import logoDarkSrc from '@/assets/logos/metarunners.png';
 import { clubRoleLabel } from '@/components/clubs/club-role';
 import { LoadingScreen } from '@/components/loading-screen';
 import { Button } from '@/components/ui/button';
@@ -11,6 +13,7 @@ import { m } from '@/paraglide/messages';
 import { clubPath, getPath } from '@/routes/paths';
 import { rememberClubJoinToken } from '@/utils/club-join';
 import { isAxiosError } from 'axios';
+import { useTheme } from 'next-themes';
 import { useEffect } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { toast } from 'sonner';
@@ -21,8 +24,15 @@ import {
 } from '@openathlete/shared';
 
 function Shell({ children }: { children: React.ReactNode }) {
+  const { resolvedTheme } = useTheme();
+  const logo = resolvedTheme === 'dark' ? logoWhiteSrc : logoDarkSrc;
   return (
     <section className="flex min-h-[60vh] flex-col items-center justify-center px-4 py-16 pt-[calc(var(--safe-top)+4rem)] pb-[calc(var(--safe-bottom)+4rem)]">
+      <img
+        src={logo}
+        alt="MetaRunners"
+        className="h-12 w-auto max-w-56 object-contain"
+      />
       <div className="flex w-full max-w-md flex-col items-center gap-6 text-center">
         {children}
       </div>

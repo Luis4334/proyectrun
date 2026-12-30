@@ -2,6 +2,8 @@ import {
   useAcceptCoachJoinLinkMutation,
   useCoachJoinLinkInfoQuery,
 } from '@/api/coach-join-link';
+import logoWhiteSrc from '@/assets/logos/metarunners-white.png';
+import logoDarkSrc from '@/assets/logos/metarunners.png';
 import { LoadingScreen } from '@/components/loading-screen';
 import { Button } from '@/components/ui/button';
 import { useAuthContext } from '@/contexts/auth';
@@ -13,6 +15,7 @@ import { m } from '@/paraglide/messages';
 import { getPath } from '@/routes/paths';
 import { rememberCoachJoinToken } from '@/utils/coach-join';
 import { isAxiosError } from 'axios';
+import { useTheme } from 'next-themes';
 import { useEffect } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { toast } from 'sonner';
@@ -20,8 +23,15 @@ import { toast } from 'sonner';
 import { coachJoinTokenSchema } from '@openathlete/shared';
 
 function Shell({ children }: { children: React.ReactNode }) {
+  const { resolvedTheme } = useTheme();
+  const logo = resolvedTheme === 'dark' ? logoWhiteSrc : logoDarkSrc;
   return (
     <section className="flex min-h-[60vh] flex-col items-center justify-center px-4 py-16 pt-[calc(var(--safe-top)+4rem)] pb-[calc(var(--safe-bottom)+4rem)]">
+      <img
+        src={logo}
+        alt="MetaRunners"
+        className="h-12 w-auto max-w-56 object-contain"
+      />
       <div className="flex w-full max-w-md flex-col items-center gap-6 text-center">
         {children}
       </div>

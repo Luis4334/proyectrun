@@ -1,0 +1,50 @@
+---
+title: Send planned workouts to your watch
+---
+
+OpenAthlete pushes each planned session to the watches the athlete connected,
+and keeps it in step with the plan: move a session and the copy on the watch
+moves with it. Export supports Garmin, Coros and Suunto.
+
+## Connect a watch
+
+The athlete opens **Settings > Connectors** and connects their account.
+A provider only appears once the instance has all of its settings; see the
+[provider setup table](/docs/getting-started/self-hosting#device-connections)
+for the credentials each one needs. Coros needs no credentials of the instance:
+it registers an OAuth client per connection and asks the athlete for their
+account region (EU, US or CN).
+
+## What is sent
+
+- Every planned training session (a `TRAINING` event) is converted to the
+  provider's workout format and scheduled on its planned day: Garmin and Coros
+  receive a structured workout, Suunto receives a workout guide.
+- The steps keep their durations, repetitions and targets (pace, heart rate or
+  power, according to what the provider accepts), with names and notes as
+  instructions.
+- Strava and Polar are read-only and take no workouts; a connected watch or
+  bike computer receives sessions through its own platform instead.
+
+## How changes stay in step
+
+The export is keyed by a hash of the session and its day:
+
+- Editing a session replaces the copy on the watch, once, when its content
+  actually changed.
+- Moving it to another day removes the old-day copy where the provider allows
+  deletion (Coros cannot delete a workout, so its copy stays on the old day).
+- Deleting the session or disconnecting the provider removes the export.
+
+An unchanged session is never resent, so providers are not rate-limited and
+duplicates do not pile up.
+
+## Manual downloads
+
+From a session's details the athlete can also download files without any
+connected account:
+
+- **ZWO** for time-based cycling blocks (ROUVY, Zwift, MyWhoosh) — see
+  [Export a planned cycling workout](/docs/guides/planned-workout-export).
+- **FIT / GPX** exports of completed activities are separate from this
+  planned-session sync.

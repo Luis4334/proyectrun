@@ -1,6 +1,7 @@
 import { z } from 'zod';
 
 export { activityAiSummarySchema as activitySummaryOutputSchema } from '@openathlete/shared';
+export { planImportDraftSchema as planImportOutputSchema } from '@openathlete/shared';
 
 /**
  * Outputs of the agents that return data. The AI service validates answers

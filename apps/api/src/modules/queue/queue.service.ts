@@ -89,6 +89,12 @@ export interface TrainingLoadRecalcJobData {
   athleteId: number;
 }
 
+/** Reading a coach's plan PDF with the AI agent, out of the request */
+export interface PlanImportJobData {
+  planImportId: string;
+  userId: number;
+}
+
 export interface ActivityProcessingJobData {
   eventActivityId: number;
   eventId: number;
@@ -122,6 +128,8 @@ export class QueueService {
     private readonly stravaUploadQueue: Queue<StravaUploadJobData>,
     @InjectQueue('training-load-recalc')
     private readonly trainingLoadRecalcQueue: Queue<TrainingLoadRecalcJobData>,
+    @InjectQueue('plan-import')
+    private readonly planImportQueue: Queue<PlanImportJobData>,
   ) {}
 
   /**
@@ -591,6 +599,18 @@ export class QueueService {
       );
       throw error;
     }
+  }
+
+  /**
+   * One extraction per upload: the import's id is the job's. A job that
+   * finished already wrote its state; a second submit is a new id anyway.
+   */
+  async addPlanImportJob(planImportId: string, userId: number): Promise<void> {
+    await this.planImportQueue.add(
+      'extract',
+      { planImportId, userId },
+      { jobId: `plan-import-${planImportId}` },
+    );
   }
 
   async getQueueStats() {
